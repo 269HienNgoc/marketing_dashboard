@@ -1,0 +1,885 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"on-surface-variant":"#3f4850","inverse-surface":"#283044","background":"#faf8ff","on-surface":"#131b2e","on-background":"#131b2e","primary-container":"#007bb9","outline":"#707881","tertiary-fixed-dim":"#ffb95f","primary":"#006194","on-secondary-fixed":"#002113","surface-container-high":"#e2e7ff","surface-container-highest":"#dae2fd","primary-fixed":"#cce5ff","on-tertiary-fixed-variant":"#653e00","on-primary-fixed":"#001d31","outline-variant":"#bfc7d2","secondary-fixed-dim":"#4edea3","secondary":"#006c49","surface-variant":"#dae2fd","on-tertiary-container":"#fffbff","surface-container-lowest":"#ffffff","error-container":"#ffdad6","on-tertiary":"#ffffff","on-error":"#ffffff","on-error-container":"#93000a","inverse-on-surface":"#eef0ff","on-secondary-fixed-variant":"#005236","on-primary-container":"#fdfcff","on-secondary-container":"#00714d","on-primary":"#ffffff","error":"#ba1a1a","on-primary-fixed-variant":"#004b73","surface-tint":"#006398","surface":"#faf8ff","secondary-fixed":"#6ffbbe","tertiary":"#825100","tertiary-fixed":"#ffddb8","on-tertiary-fixed":"#2a1700","tertiary-container":"#a36700","secondary-container":"#6cf8bb","surface-dim":"#d2d9f4","surface-container-low":"#f2f3ff","surface-container":"#eaedff","surface-bright":"#faf8ff","inverse-primary":"#93ccff","primary-fixed-dim":"#93ccff","on-secondary":"#ffffff"},borderRadius:{DEFAULT:"0.25rem",lg:"0.5rem",xl:"0.75rem",full:"9999px"},spacing:{gutter:"0.75rem",margin:"1rem","space-md":"0.75rem","space-sm":"0.5rem","space-lg":"1rem","space-xs":"0.25rem","space-xl":"1.5rem"},fontFamily:{"body-lg":["Inter"],"label-sm":["Inter"],"label-lg":["Inter"],"headline-md":["Plus Jakarta Sans"],"headline-lg":["Plus Jakarta Sans"],"kpi-value":["Plus Jakarta Sans"],"body-sm":["Inter"],"body-md":["Inter"],"headline-sm":["Plus Jakarta Sans"],"display-lg":["Plus Jakarta Sans"],"display-lg-mobile":["Plus Jakarta Sans"],"label-md":["Inter"]},fontSize:{"body-lg":["16px",{lineHeight:"24px",fontWeight:"400"}],"label-sm":["11px",{lineHeight:"14px",letterSpacing:"0.03em",fontWeight:"600"}],"label-lg":["14px",{lineHeight:"20px",fontWeight:"500"}],"headline-md":["20px",{lineHeight:"26px",letterSpacing:"-0.01em",fontWeight:"600"}],"headline-lg":["24px",{lineHeight:"30px",letterSpacing:"-0.015em",fontWeight:"600"}],"kpi-value":["28px",{lineHeight:"34px",letterSpacing:"-0.02em",fontWeight:"700"}],"body-sm":["12px",{lineHeight:"16px",fontWeight:"400"}],"body-md":["14px",{lineHeight:"20px",fontWeight:"400"}],"headline-sm":["16px",{lineHeight:"22px",fontWeight:"600"}],"display-lg":["32px",{lineHeight:"38px",letterSpacing:"-0.02em",fontWeight:"700"}],"display-lg-mobile":["26px",{lineHeight:"32px",letterSpacing:"-0.02em",fontWeight:"700"}],"label-md":["12px",{lineHeight:"16px",letterSpacing:"0.01em",fontWeight:"500"}]}}}}</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-screen w-72 bg-surface-container-lowest shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-50 flex flex-col justify-between"><div class="flex flex-col flex-1 overflow-y-auto"><div class="p-space-lg flex items-center gap-3 bg-surface-container-lowest"><div class="w-10 h-10 rounded-lg bg-primary flex items-center justify-center text-on-primary shadow-sm flex-shrink-0"><span class="material-symbols-outlined text-[24px]">local_hospital</span></div><div class="flex flex-col min-w-0"><span class="font-headline-sm text-headline-sm text-on-surface truncate">RHMSG &amp; Đăng Lưu</span><span class="font-label-sm text-label-sm text-on-surface-variant truncate">Hệ thống Quản trị &amp; CRM</span></div></div><div class="px-space-md pb-space-md"><div class="bg-surface-container-low rounded-lg p-space-sm flex items-center justify-between cursor-pointer hover:bg-surface-container transition-colors"><div class="flex items-center gap-2 min-w-0"><span class="material-symbols-outlined text-primary text-[20px] flex-shrink-0">domain</span><div class="flex flex-col min-w-0"><span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Cơ sở / Nhãn hàng</span><span class="font-label-lg text-label-lg text-on-surface truncate font-semibold">Tất cả thương hiệu</span></div></div><span class="material-symbols-outlined text-on-surface-variant text-[20px]">unfold_more</span></div></div><nav class="flex-1 px-space-md space-y-1" data-active-classes="bg-primary-container text-on-primary-container font-semibold shadow-sm"><a class="flex items-center gap-3 px-space-md py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="tong-quan" href="#"><span class="material-symbols-outlined text-[20px]">dashboard</span><span class="truncate">Tổng quan</span></a><a class="flex items-center gap-3 px-space-md py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="tang-truong-fanpage" href="#"><span class="material-symbols-outlined text-[20px]">trending_up</span><span class="truncate">Tăng trưởng Fanpage</span></a><a class="flex items-center gap-3 px-space-md py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="hieu-qua-noi-dung" href="#"><span class="material-symbols-outlined text-[20px]">article</span><span class="truncate">Hiệu quả Nội dung</span></a><a class="flex items-center gap-3 px-space-md py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="hieu-qua-video" href="#"><span class="material-symbols-outlined text-[20px]">smart_display</span><span class="truncate">Hiệu quả Video</span></a><a class="flex items-center gap-3 px-space-md py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="hieu-qua-quang-cao" href="#"><span class="material-symbols-outlined text-[20px]">campaign</span><span class="truncate">Hiệu quả Quảng cáo</span></a><a class="flex items-center gap-3 px-space-md py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="inbox-dat-hen" href="#"><span class="material-symbols-outlined text-[20px]">chat</span><span class="truncate">Inbox &amp; Đặt hẹn</span></a><a class="flex items-center gap-3 px-space-md py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="hieu-suat-quan-tri-vien" href="#"><span class="material-symbols-outlined text-[20px]">badge</span><span class="truncate">Hiệu suất Quản trị viên</span></a><a class="flex items-center gap-3 px-space-md py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="chi-tiet-chien-dich" href="#"><span class="material-symbols-outlined text-[20px]">insights</span><span class="truncate">Chi tiết Chiến dịch</span></a></nav></div><div class="p-space-md bg-surface-container-low mx-space-md mb-space-md rounded-lg flex items-center justify-between"><div class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-secondary-fixed-dim animate-pulse"></span><span class="font-label-sm text-label-sm text-on-surface-variant font-medium">Pancake v3.4.1 Connected</span></div><span class="material-symbols-outlined text-on-surface-variant text-[18px]">cloud_done</span></div></aside><div class="pl-72 flex flex-col min-h-screen"><header class="fixed top-0 left-72 right-0 h-16 bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 px-gutter flex items-center justify-between"><div class="flex items-center gap-space-md flex-1 max-w-xl"><div class="relative w-full max-w-sm"><span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant text-[20px]">search</span><input class="w-full pl-10 pr-4 py-2 bg-surface-container-low rounded-lg text-on-surface placeholder-on-surface-variant text-body-sm font-body-sm outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary transition-all" placeholder="Tìm kiếm chiến dịch, bác sĩ, cơ sở..." type="text"/></div><div class="hidden xl:flex items-center gap-2 px-3 py-1.5 bg-secondary-container/40 rounded-full text-on-secondary-container"><span class="material-symbols-outlined text-[16px]">sync</span><span class="font-label-sm text-label-sm font-semibold">Meta Ads &amp; Pancake: Đã đồng bộ</span></div></div><div class="flex items-center gap-space-md"><div class="flex items-center gap-2 px-3 py-2 bg-surface-container-low rounded-lg text-on-surface hover:bg-surface-container transition-colors cursor-pointer"><span class="material-symbols-outlined text-primary text-[20px]">calendar_today</span><span class="font-label-lg text-label-lg font-medium">Tháng hiện tại: 01/07/2024 - 31/07/2024</span><span class="material-symbols-outlined text-on-surface-variant text-[18px]">arrow_drop_down</span></div><button class="w-9 h-9 rounded-lg flex items-center justify-center text-on-surface-variant hover:bg-surface-container transition-colors relative"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-2 right-2 w-2 h-2 rounded-full bg-error"></span></button><div class="h-6 w-px bg-outline-variant/40"></div><div class="flex items-center gap-3 pl-1"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><div class="hidden md:flex flex-col text-left"><span class="font-label-lg text-label-lg font-semibold text-on-surface leading-tight">BS. Quản trị viên</span><span class="font-label-sm text-label-sm text-on-surface-variant leading-tight">Giám đốc Marketing</span></div></div></div></header><main class="w-full pt-16 bg-surface min-h-screen"><div class="flex flex-col w-full">
+<!-- Top Command & Action Bar -->
+<div class="px-space-xl pt-space-lg pb-space-md">
+<div class="flex flex-col gap-4">
+<!-- Breadcrumb & Top Metadata -->
+<div class="flex flex-wrap items-center justify-between gap-4">
+<div class="flex items-center gap-2">
+<span class="font-label-md text-label-md text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">bar_chart</span>
+            Báo cáo Kênh
+          </span>
+<span class="text-outline-variant font-label-md">/</span>
+<span class="font-label-md text-label-md text-primary font-semibold">Hiệu quả Video (Video Analytics)</span>
+<span class="w-1.5 h-1.5 rounded-full bg-secondary-fixed-dim"></span>
+<span class="font-label-sm text-label-sm text-secondary px-2 py-0.5 bg-secondary-container/50 rounded-full font-semibold">Realtime Analytics v3.4</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<button class="px-3.5 py-2 bg-surface-container-lowest text-on-surface rounded-lg font-label-lg text-label-lg shadow-sm hover:bg-surface-container transition-all flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px]">sync</span>
+<span>Đồng bộ Reel &amp; TikTok API</span>
+</button>
+<button class="px-3.5 py-2 bg-primary text-on-primary rounded-lg font-label-lg text-label-lg shadow-sm hover:bg-primary-container transition-all flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">file_download</span>
+<span>Xuất báo cáo Video (PDF/XLS)</span>
+</button>
+</div>
+</div>
+<!-- Main Title Block & Subtitle -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+<div class="max-w-4xl">
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">
+            Hiệu quả Video &amp; Kênh Ngắn (Reels, TikTok, YouTube Shorts Analytics)
+          </h1>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+            Phân tích chuyên sâu sản lượng video, tổng lượt xem, thời lượng giữ chân người xem (Retention &amp; Drop-off), tỷ lệ xem hết và năng lực kéo lead đặt hẹn thực tế.
+          </p>
+</div>
+<div class="flex items-center gap-2 self-start md:self-auto bg-surface-container-low px-3 py-1.5 rounded-lg text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-[18px]">verified_user</span>
+<span class="font-label-sm text-label-sm font-semibold">Nha Khoa Đăng Lưu &amp; RHMSG System</span>
+</div>
+</div>
+<!-- Filters & Platform Segment Bar -->
+<div class="bg-surface-container-lowest p-space-sm rounded-xl shadow-sm flex flex-wrap items-center justify-between gap-3">
+<div class="flex flex-wrap items-center gap-1.5">
+<button class="px-3.5 py-1.5 rounded-full font-label-md text-label-md bg-primary text-on-primary font-semibold shadow-sm transition-all flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px]">video_library</span>
+<span>Tất cả kênh (64)</span>
+</button>
+<button class="px-3 py-1.5 rounded-full font-label-md text-label-md bg-surface-container-low text-on-surface hover:bg-surface-container transition-colors flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-primary">play_circle</span>
+<span>Facebook Reels (26)</span>
+</button>
+<button class="px-3 py-1.5 rounded-full font-label-md text-label-md bg-surface-container-low text-on-surface hover:bg-surface-container transition-colors flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-[#000000]">graphic_eq</span>
+<span>TikTok Videos (24)</span>
+</button>
+<button class="px-3 py-1.5 rounded-full font-label-md text-label-md bg-surface-container-low text-on-surface hover:bg-surface-container transition-colors flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-error">subscriptions</span>
+<span>YouTube Shorts (10)</span>
+</button>
+<button class="px-3 py-1.5 rounded-full font-label-md text-label-md bg-surface-container-low text-on-surface hover:bg-surface-container transition-colors flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-tertiary">clinical_notes</span>
+<span>BS Tư Vấn &gt;3p (4)</span>
+</button>
+</div>
+<div class="flex items-center gap-2">
+<div class="flex items-center gap-1.5 px-3 py-1.5 bg-surface-container-low rounded-lg text-on-surface font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-primary text-[16px]">apartment</span>
+<span>Tất cả cơ sở (16 phòng khám)</span>
+<span class="material-symbols-outlined text-on-surface-variant text-[16px]">arrow_drop_down</span>
+</div>
+<div class="flex items-center gap-1.5 px-3 py-1.5 bg-surface-container-low rounded-lg text-on-surface font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-primary text-[16px]">calendar_month</span>
+<span>Tháng 07/2024</span>
+<span class="material-symbols-outlined text-on-surface-variant text-[16px]">arrow_drop_down</span>
+</div>
+<button class="px-3 py-1.5 bg-surface-container-high text-primary rounded-lg font-label-sm text-label-sm font-semibold flex items-center gap-1 hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-[16px]">compare_arrows</span>
+<span>So sánh MoM: Bật</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Section 2: 5 KPI Header Cards -->
+<div class="px-space-xl py-space-sm">
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-space-md">
+<!-- Card 1: Tổng video xuất bản -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col justify-between relative overflow-hidden group hover:shadow-md transition-all">
+<div class="absolute right-0 top-0 w-24 h-24 bg-primary/5 rounded-bl-full pointer-events-none transition-transform group-hover:scale-110"></div>
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-md text-label-md text-on-surface-variant font-medium">Tổng video xuất bản</span>
+<span class="w-8 h-8 rounded-lg bg-surface-container-low flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">movie</span>
+</span>
+</div>
+<div class="flex items-baseline gap-2">
+<span class="font-kpi-value text-kpi-value text-on-surface">64</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">video</span>
+</div>
+<div class="mt-3 flex flex-col gap-1.5">
+<div class="flex items-center gap-1.5">
+<span class="inline-flex items-center px-1.5 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]">arrow_upward</span> +28.0%
+            </span>
+<span class="font-label-sm text-label-sm text-secondary font-semibold">Vượt kế hoạch (+14)</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">26 Reels • 24 TikTok • 10 Shorts • 4 BS</span>
+</div>
+</div>
+<!-- Card 2: Tổng Video Views -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col justify-between relative overflow-hidden group hover:shadow-md transition-all">
+<div class="absolute right-0 top-0 w-24 h-24 bg-secondary/5 rounded-bl-full pointer-events-none transition-transform group-hover:scale-110"></div>
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-md text-label-md text-on-surface-variant font-medium">Tổng Video Views</span>
+<span class="w-8 h-8 rounded-lg bg-surface-container-low flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</span>
+</div>
+<div class="flex items-baseline gap-2">
+<span class="font-kpi-value text-kpi-value text-on-surface">642.8K</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">lượt xem</span>
+</div>
+<div class="mt-3 flex flex-col gap-1.5">
+<div class="flex items-center gap-1.5">
+<span class="inline-flex items-center px-1.5 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]">trending_up</span> +24.3%
+            </span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">T6: 517.1K views</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">TikTok 54.8% • FB Reels 34.0%</span>
+</div>
+</div>
+<!-- Card 3: Thời lượng xem trung bình -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col justify-between relative overflow-hidden group hover:shadow-md transition-all">
+<div class="absolute right-0 top-0 w-24 h-24 bg-tertiary/5 rounded-bl-full pointer-events-none transition-transform group-hover:scale-110"></div>
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-md text-label-md text-on-surface-variant font-medium">Thời lượng xem TB (Avg Watch)</span>
+<span class="w-8 h-8 rounded-lg bg-surface-container-low flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-[18px]">timer</span>
+</span>
+</div>
+<div class="flex items-baseline gap-2">
+<span class="font-kpi-value text-kpi-value text-on-surface">0:42s</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">/ video</span>
+</div>
+<div class="mt-3 flex flex-col gap-1.5">
+<div class="flex items-center gap-1.5">
+<span class="inline-flex items-center px-1.5 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]">arrow_upward</span> +6 giây
+            </span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">So với Tháng 6</span>
+</div>
+<span class="font-body-sm text-body-sm text-secondary font-medium truncate">Tỷ lệ giữ chân người xem tăng mạnh</span>
+</div>
+</div>
+<!-- Card 4: Tỷ lệ xem hết video -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col justify-between relative overflow-hidden group hover:shadow-md transition-all">
+<div class="absolute right-0 top-0 w-24 h-24 bg-primary/5 rounded-bl-full pointer-events-none transition-transform group-hover:scale-110"></div>
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-md text-label-md text-on-surface-variant font-medium">Tỷ lệ xem hết (Completion Rate)</span>
+<span class="w-8 h-8 rounded-lg bg-surface-container-low flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">check_circle</span>
+</span>
+</div>
+<div class="flex items-baseline gap-2">
+<span class="font-kpi-value text-kpi-value text-on-surface">28.5%</span>
+<span class="font-label-sm text-label-sm text-secondary font-semibold">Mục tiêu &gt;25%</span>
+</div>
+<div class="mt-3 flex flex-col gap-1.5">
+<div class="flex items-center gap-1.5">
+<span class="inline-flex items-center px-1.5 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]">verified</span> 71.4%
+            </span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Vượt qua 3 giây đầu</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Drop-off sau 15s chỉ còn 34%</span>
+</div>
+</div>
+<!-- Card 5: Đóng góp Inbox & Hẹn -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col justify-between relative overflow-hidden group hover:shadow-md transition-all">
+<div class="absolute right-0 top-0 w-24 h-24 bg-secondary-container/20 rounded-bl-full pointer-events-none transition-transform group-hover:scale-110"></div>
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-md text-label-md text-on-surface-variant font-medium">Đóng góp Inbox &amp; Đặt hẹn</span>
+<span class="w-8 h-8 rounded-lg bg-surface-container-low flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[18px]">mark_chat_unread</span>
+</span>
+</div>
+<div class="flex items-baseline gap-2">
+<span class="font-kpi-value text-kpi-value text-on-surface">206</span>
+<span class="font-label-sm text-label-sm text-secondary font-semibold">Inbox chuyển đổi</span>
+</div>
+<div class="mt-3 flex flex-col gap-1.5">
+<div class="flex items-center justify-between">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Có SĐT: <strong>110 (53.4%)</strong></span>
+<span class="font-label-sm text-label-sm font-bold text-primary bg-primary-fixed px-1.5 py-0.2 rounded">36 Khám</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">FB Reels dẫn đầu 41.7% số lead</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Section 3: Khối Phân tích Đa chiều Video (2 Cột Bento Asymmetric) -->
+<div class="px-space-xl py-space-md">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg">
+<!-- Cột Trái (7 Cột): Benchmark Kênh & Audience Retention Curve -->
+<div class="lg:col-span-7 flex flex-col gap-space-lg">
+<!-- Block 1: Benchmark Hiệu năng Giữa các Kênh Video -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm">
+<div class="flex items-center justify-between mb-space-md">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Benchmark Hiệu năng Giữa các Kênh Video</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">So sánh sản lượng, phạm vi xem, thời gian giữ chân và hiệu quả kéo lead tư vấn chuyên sâu.</p>
+</div>
+<span class="font-label-sm text-label-sm px-2.5 py-1 bg-surface-container rounded-lg text-on-surface-variant font-medium">Dữ liệu Meta &amp; TikTok API</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<!-- Kênh 1: Facebook Reels -->
+<div class="bg-surface-container-low p-space-md rounded-xl flex flex-col justify-between hover:bg-surface-container transition-colors">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-lg bg-primary-container text-on-primary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">play_arrow</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Facebook Reels</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">26 video xuất bản</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm bg-secondary-container text-on-secondary-container px-2 py-0.5 rounded font-bold">Top Lead ROI</span>
+</div>
+<div class="my-3 grid grid-cols-3 gap-2 py-2 border-y-0 bg-surface-container-lowest/60 rounded-lg p-2">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Lượt xem</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">218.4K</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Watch TB</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">0:24s</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Xem hết %</span>
+<span class="font-headline-sm text-headline-sm text-secondary font-bold">34.2%</span>
+</div>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant">
+<span class="font-body-sm text-body-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-primary text-[16px]">chat</span>
+                  Dẫn đầu Inbox đặt hẹn:
+                </span>
+<span class="font-headline-sm text-headline-sm text-primary font-bold">86 Inbox (41.7%)</span>
+</div>
+</div>
+<!-- Kênh 2: TikTok Videos -->
+<div class="bg-surface-container-low p-space-md rounded-xl flex flex-col justify-between hover:bg-surface-container transition-colors">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-lg bg-on-surface text-surface flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">graphic_eq</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">TikTok Videos</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">24 video xuất bản</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm bg-primary-fixed text-on-primary-fixed font-bold px-2 py-0.5 rounded">Viral Mạnh Nhất</span>
+</div>
+<div class="my-3 grid grid-cols-3 gap-2 py-2 bg-surface-container-lowest/60 rounded-lg p-2">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Lượt xem</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">352.1K</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Watch TB</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">0:18s</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Xem hết %</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">26.8%</span>
+</div>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant">
+<span class="font-body-sm text-body-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-secondary text-[16px]">bolt</span>
+                  Độ phủ Brand &amp; Inbox:
+                </span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">82 Inbox (39.8%)</span>
+</div>
+</div>
+<!-- Kênh 3: YouTube Shorts -->
+<div class="bg-surface-container-low p-space-md rounded-xl flex flex-col justify-between hover:bg-surface-container transition-colors">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-lg bg-error-container text-on-error-container flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">smart_display</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">YouTube Shorts</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">10 video xuất bản</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm bg-surface-container-highest text-on-surface-variant font-bold px-2 py-0.5 rounded">Độ Bền View Cao</span>
+</div>
+<div class="my-3 grid grid-cols-3 gap-2 py-2 bg-surface-container-lowest/60 rounded-lg p-2">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Lượt xem</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">58.3K</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Watch TB</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">0:31s</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Xem hết %</span>
+<span class="font-headline-sm text-headline-sm text-secondary font-bold">38.4%</span>
+</div>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant">
+<span class="font-body-sm text-body-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-primary text-[16px]">chat_bubble_outline</span>
+                  Inbox tìm hiểu dịch vụ:
+                </span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">24 Inbox (11.6%)</span>
+</div>
+</div>
+<!-- Kênh 4: Video dài >3 phút Bác sĩ tư vấn -->
+<div class="bg-surface-container-low p-space-md rounded-xl flex flex-col justify-between hover:bg-surface-container transition-colors">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-lg bg-tertiary-fixed text-on-tertiary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">medical_services</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Video Dài Bác Sĩ &gt;3p</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">4 chuyên đề lâm sàng</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm bg-tertiary-fixed-dim text-on-tertiary-fixed-variant font-bold px-2 py-0.5 rounded">High-Value Lead</span>
+</div>
+<div class="my-3 grid grid-cols-3 gap-2 py-2 bg-surface-container-lowest/60 rounded-lg p-2">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Lượt xem</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">14.0K</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Watch TB</span>
+<span class="font-headline-sm text-headline-sm text-tertiary font-bold">2:15s</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Xem hết %</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">18.6%</span>
+</div>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant">
+<span class="font-body-sm text-body-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-tertiary text-[16px]">stars</span>
+                  Implant &amp; Phẫu thuật hàm:
+                </span>
+<span class="font-headline-sm text-headline-sm text-tertiary font-bold">14 Inbox VIP (6.8%)</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Block 2: Đường cong Giữ chân Khán giả (Audience Retention Curve - Drop-off Rate) -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm">
+<div class="flex items-center justify-between mb-2">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Đường cong Giữ chân Khán giả (Audience Retention &amp; Drop-off)</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Mức độ suy giảm người xem theo thời gian thực tại các mốc quyết định (Mẫu tổng hợp 64 video)</p>
+</div>
+<div class="flex items-center gap-2">
+<span class="inline-flex items-center gap-1 font-label-sm text-label-sm px-2 py-1 rounded bg-secondary-container text-on-secondary-container font-semibold">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+                Tỷ lệ Hook 3s: 71.4%
+              </span>
+</div>
+</div>
+<!-- Retention Curve Visual Representation via SVG -->
+<div class="mt-4 p-space-md bg-surface-container-low rounded-xl">
+<div class="w-full h-44 relative">
+<svg class="w-full h-full" fill="none" preserveaspectratio="none" viewbox="0 0 700 160" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<lineargradient id="retentionGrad" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#006194" stop-opacity="0.32"></stop>
+<stop offset="100%" stop-color="#006194" stop-opacity="0.0"></stop>
+</lineargradient>
+</defs>
+<!-- Reference Lines -->
+<line opacity="0.3" stroke="#bfc7d2" stroke-dasharray="3 3" x1="0" x2="700" y1="20" y2="20"></line>
+<line opacity="0.3" stroke="#bfc7d2" stroke-dasharray="3 3" x1="0" x2="700" y1="70" y2="70"></line>
+<line opacity="0.3" stroke="#bfc7d2" stroke-dasharray="3 3" x1="0" x2="700" y1="120" y2="120"></line>
+<!-- Retention Area -->
+<path d="M 0,10 Q 70,45 140,55 T 315,90 T 490,112 T 700,121 L 700,160 L 0,160 Z" fill="url(#retentionGrad)"></path>
+<!-- Retention Line -->
+<path d="M 0,10 Q 70,45 140,55 T 315,90 T 490,112 T 700,121" stroke="#006194" stroke-linecap="round" stroke-width="3"></path>
+<!-- Milestone Points -->
+<!-- Point 0s (100%) -->
+<circle cx="5" cy="10" fill="#006194" r="5" stroke="#ffffff" stroke-width="2"></circle>
+<!-- Point 3s (71.4%) -->
+<circle cx="140" cy="55" fill="#006c49" r="6" stroke="#ffffff" stroke-width="2"></circle>
+<!-- Point 15s (48.2%) -->
+<circle cx="315" cy="90" fill="#006194" r="5" stroke="#ffffff" stroke-width="2"></circle>
+<!-- Point 30s (34.0%) -->
+<circle cx="490" cy="112" fill="#006194" r="5" stroke="#ffffff" stroke-width="2"></circle>
+<!-- Point End (28.5%) -->
+<circle cx="695" cy="121" fill="#825100" r="5" stroke="#ffffff" stroke-width="2"></circle>
+</svg>
+</div>
+<!-- Milestone Details Grid -->
+<div class="grid grid-cols-5 gap-2 mt-4 pt-3 border-t-0 bg-surface-container-lowest rounded-lg p-space-sm text-center">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">Giây 0 (Start)</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">100%</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Bắt đầu phát</span>
+</div>
+<div class="flex flex-col bg-secondary-container/30 rounded py-1">
+<span class="font-label-sm text-label-sm text-secondary font-bold">Giây 3 (Hook)</span>
+<span class="font-headline-sm text-headline-sm text-secondary font-bold">71.4%</span>
+<span class="font-body-sm text-body-sm text-secondary font-medium">Hook thành công</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">Giây 15 (Body)</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">48.2%</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Giữ chân ổn định</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">Giây 30 (CTA)</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">34.0%</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Xuất hiện CTA</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">Kết thúc Video</span>
+<span class="font-headline-sm text-headline-sm text-tertiary font-bold">28.5%</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Xem trọn vẹn</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Cột Phải (5 Cột): Top Hook 3s + Team Performance + Hộp Cảnh báo -->
+<div class="lg:col-span-5 flex flex-col gap-space-lg">
+<!-- Khối 1: Top Hook 3 Giây Đầu Hiệu Quả Nhất -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm">
+<div class="flex items-center justify-between mb-3">
+<h2 class="font-headline-sm text-headline-sm text-on-surface flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[20px]">auto_awesome</span>
+              Top Hook 3 Giây Đầu Hiệu Quả
+            </h2>
+<span class="font-label-sm text-label-sm text-secondary font-bold">Retention &gt; 70%</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-sm">
+            Công thức mở đầu trực diện vào vấn đề nỗi đau và cảnh báo sai lầm có tỷ lệ giữ chân cao nhất.
+          </p>
+<div class="space-y-3">
+<!-- Hook 1 -->
+<div class="p-3 bg-surface-container-low rounded-xl flex items-center justify-between gap-3 hover:bg-surface-container transition-all">
+<div class="flex items-start gap-3 min-w-0">
+<span class="w-6 h-6 rounded-full bg-primary text-on-primary font-label-sm text-label-sm flex items-center justify-center font-bold flex-shrink-0">1</span>
+<div class="min-w-0">
+<p class="font-label-lg text-label-lg text-on-surface font-semibold truncate">
+                    "3 dấu hiệu răng khôn mọc ngầm cần nhổ gấp"
+                  </p>
+<span class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1 mt-0.5">
+<span class="material-symbols-outlined text-[14px] text-primary">play_circle</span> TikTok &amp; Reels • BS. Khắc Triệu
+                  </span>
+</div>
+</div>
+<div class="text-right flex-shrink-0">
+<span class="font-headline-sm text-headline-sm text-secondary font-bold">78.5%</span>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">Giữ chân 3s</span>
+</div>
+</div>
+<!-- Hook 2 -->
+<div class="p-3 bg-surface-container-low rounded-xl flex items-center justify-between gap-3 hover:bg-surface-container transition-all">
+<div class="flex items-start gap-3 min-w-0">
+<span class="w-6 h-6 rounded-full bg-surface-container-high text-on-surface font-label-sm text-label-sm flex items-center justify-center font-bold flex-shrink-0">2</span>
+<div class="min-w-0">
+<p class="font-label-lg text-label-lg text-on-surface font-semibold truncate">
+                    "Tại sao không nên niềng răng giá rẻ tại nha khoa kém uy tín?"
+                  </p>
+<span class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1 mt-0.5">
+<span class="material-symbols-outlined text-[14px] text-primary">play_circle</span> YouTube Shorts • Chuyên khoa Chỉnh nha
+                  </span>
+</div>
+</div>
+<div class="text-right flex-shrink-0">
+<span class="font-headline-sm text-headline-sm text-secondary font-bold">74.2%</span>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">Giữ chân 3s</span>
+</div>
+</div>
+<!-- Hook 3 -->
+<div class="p-3 bg-surface-container-low rounded-xl flex items-center justify-between gap-3 hover:bg-surface-container transition-all">
+<div class="flex items-start gap-3 min-w-0">
+<span class="w-6 h-6 rounded-full bg-surface-container-high text-on-surface font-label-sm text-label-sm flex items-center justify-center font-bold flex-shrink-0">3</span>
+<div class="min-w-0">
+<p class="font-label-lg text-label-lg text-on-surface font-semibold truncate">
+                    "Trồng răng Implant có đau như lời đồn không?"
+                  </p>
+<span class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1 mt-0.5">
+<span class="material-symbols-outlined text-[14px] text-primary">play_circle</span> FB Reels • BS. Nguyễn Quang Tiến
+                  </span>
+</div>
+</div>
+<div class="text-right flex-shrink-0">
+<span class="font-headline-sm text-headline-sm text-secondary font-bold">71.0%</span>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">Giữ chân 3s</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Khối 2: Hiệu suất Đội ngũ Sản xuất Video (Video Production Team) -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm">
+<div class="flex items-center justify-between mb-3">
+<h2 class="font-headline-sm text-headline-sm text-on-surface flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">groups</span>
+              Hiệu suất Đội ngũ Sản xuất Video
+            </h2>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">Tháng 07/2024</span>
+</div>
+<div class="space-y-3">
+<!-- Nhân sự 1 -->
+<div class="p-3 bg-surface-container-low rounded-xl flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary text-on-primary flex items-center justify-center font-bold">
+                  MT
+                </div>
+<div>
+<h4 class="font-label-lg text-label-lg text-on-surface font-semibold">Minh Thư</h4>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Video Producer &amp; BS. Host</span>
+</div>
+</div>
+<div class="flex items-center gap-4 text-right">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Sản lượng</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">16 video</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Lượt xem</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">312.4K</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-secondary block font-bold">Inbox Lead</span>
+<span class="font-headline-sm text-headline-sm text-secondary font-bold">78</span>
+</div>
+</div>
+</div>
+<!-- Nhân sự 2 -->
+<div class="p-3 bg-surface-container-low rounded-xl flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-secondary text-on-secondary flex items-center justify-center font-bold">
+                  HK
+                </div>
+<div>
+<h4 class="font-label-lg text-label-lg text-on-surface font-semibold">Hoàng Khang</h4>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Motion &amp; Video Editor</span>
+</div>
+</div>
+<div class="flex items-center gap-4 text-right">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Sản lượng</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">28 video</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Lượt xem</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">420.5K</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-primary block font-bold">Hoàn tất TB</span>
+<span class="font-headline-sm text-headline-sm text-primary font-bold">31.2%</span>
+</div>
+</div>
+</div>
+<!-- Nhân sự 3 -->
+<div class="p-3 bg-surface-container-low rounded-xl flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-tertiary text-on-tertiary flex items-center justify-center font-bold">
+                  QB
+                </div>
+<div>
+<h4 class="font-label-lg text-label-lg text-on-surface font-semibold">Quốc Bảo</h4>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Kênh &amp; Quay dựng hiện trường</span>
+</div>
+</div>
+<div class="flex items-center gap-4 text-right">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Sản lượng</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">20 video</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Lượt xem</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">198.2K</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-secondary block font-bold">Inbox Lead</span>
+<span class="font-headline-sm text-headline-sm text-secondary font-bold">56</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Khối 3: Hộp cảnh báo thuật toán & Đề xuất hành động -->
+<div class="bg-surface-container-high p-space-md rounded-xl flex items-start gap-3">
+<div class="w-9 h-9 rounded-lg bg-tertiary-container text-on-tertiary-container flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[20px]">lightbulb</span>
+</div>
+<div class="space-y-1">
+<h4 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Cảnh báo thuật toán &amp; Khuyến nghị nội dung</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Duy trì tần suất đăng TikTok vào khung giờ vàng <strong>19h30 - 21h30</strong>. Cần bổ sung <strong>phụ đề động (animated captions)</strong> có màu tương phản cao cho 100% video chia sẻ lâm sàng để giảm tỷ lệ drop-off trong 5 giây đầu.
+            </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Section 4: Video Master Matrix (Bảng Chi tiết Video & Chỉ số Kỹ thuật) -->
+<div class="px-space-xl py-space-md mb-space-xl">
+<div class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden">
+<!-- Table Header & Tab Filters -->
+<div class="p-space-lg flex flex-col md:flex-row md:items-center justify-between gap-4">
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Bảng Chi tiết Video &amp; Chỉ số Tương tác Kỹ thuật (Video Master Matrix)</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Toàn bộ 64 video đã đăng tải với dữ liệu thời lượng, lượt xem thực, chuyển đổi lead và đề xuất tinh chỉnh.</p>
+</div>
+<!-- Filter Sub-tabs -->
+<div class="flex items-center gap-1 bg-surface-container-low p-1 rounded-lg self-start md:self-auto">
+<button class="px-3 py-1.5 rounded-lg bg-surface-container-lowest text-on-surface font-label-sm text-label-sm font-semibold shadow-sm transition-all">
+            Top Lượt xem
+          </button>
+<button class="px-3 py-1.5 rounded-lg text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm transition-all">
+            Top Tỷ lệ hoàn tất
+          </button>
+<button class="px-3 py-1.5 rounded-lg text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm transition-all">
+            Top Chuyển đổi Lead
+          </button>
+<button class="px-3 py-1.5 rounded-lg text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm transition-all">
+            Cần tối ưu Hook đầu
+          </button>
+</div>
+</div>
+<!-- Table Content Container -->
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider">
+<th class="py-3 px-space-lg">Video &amp; Thời lượng</th>
+<th class="py-3 px-space-md">Tiêu đề &amp; Chủ đề</th>
+<th class="py-3 px-space-md">Kênh phát</th>
+<th class="py-3 px-space-md">Người phụ trách</th>
+<th class="py-3 px-space-md">Ngày đăng</th>
+<th class="py-3 px-space-md text-right">Lượt xem</th>
+<th class="py-3 px-space-md text-right">Watch TB</th>
+<th class="py-3 px-space-md text-right">Xem hết %</th>
+<th class="py-3 px-space-md text-right">Tương tác</th>
+<th class="py-3 px-space-md text-right">Inbox Lead</th>
+<th class="py-3 px-space-lg text-center">Đánh giá &amp; Gợi ý</th>
+</tr>
+</thead>
+<tbody class="font-body-sm text-body-sm text-on-surface">
+<!-- Row 1: Reel Implant -->
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="py-3.5 px-space-lg">
+<div class="relative w-20 h-12 rounded-lg overflow-hidden bg-surface-container flex-shrink-0 shadow-sm">
+<img class="w-full h-full object-cover" data-alt="A cinematic close-up of a dentist consulting with a patient in a high-tech modern clinic, clean lighting, dental equipment in soft focus, hospital clinical blue accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAA92rtGrtwSbvlP7IY8zc2a7qmbea5LZ26tOO9WjX1zOqAptz0I-_4J5j2JTODmmTF4H_KhgFPcjx1MD2vCYG1BLTSzy3crj2Ibl9k-0gJpBeL4XE5p584yIWuBWxKYSw7BFtGuDFWTaU__9TpREq21ueIuuQWMBwALfU4iZmBmm7CQI8NxtRhSYkH6-jpPIes9w6g9DvnY51KsMCO4LHG1wntdWvItDrK7yZekLiK"/>
+<span class="absolute bottom-1 right-1 bg-inverse-surface/80 text-inverse-on-surface font-label-sm text-[10px] px-1 rounded font-bold">0:48</span>
+</div>
+</td>
+<td class="py-3.5 px-space-md max-w-xs">
+<div class="font-label-lg text-label-lg font-semibold text-on-surface line-clamp-1">3 dấu hiệu răng khôn mọc ngầm cần nhổ gấp</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Phẫu thuật tiểu phẫu • Ca lâm sàng</span>
+</td>
+<td class="py-3.5 px-space-md">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]">play_circle</span> FB Reels
+                </span>
+</td>
+<td class="py-3.5 px-space-md">
+<div class="font-medium">Minh Thư</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">BS. Khắc Triệu host</div>
+</td>
+<td class="py-3.5 px-space-md font-label-sm text-label-sm text-on-surface-variant">04/07/2024</td>
+<td class="py-3.5 px-space-md text-right font-headline-sm text-headline-sm font-bold text-on-surface">68.4K</td>
+<td class="py-3.5 px-space-md text-right font-medium">0:32s</td>
+<td class="py-3.5 px-space-md text-right font-headline-sm text-headline-sm text-secondary font-bold">39.2%</td>
+<td class="py-3.5 px-space-md text-right">
+<div class="font-medium">3,420</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">214 cmt • 86 share</div>
+</td>
+<td class="py-3.5 px-space-md text-right">
+<span class="font-headline-sm text-headline-sm text-primary font-bold">32</span>
+<div class="font-body-sm text-body-sm text-secondary font-medium">18 SĐT</div>
+</td>
+<td class="py-3.5 px-space-lg text-center">
+<span class="px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold">
+                  Viral Tốt • Duy trì Hook
+                </span>
+</td>
+</tr>
+<!-- Row 2: TikTok Niềng răng -->
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="py-3.5 px-space-lg">
+<div class="relative w-20 h-12 rounded-lg overflow-hidden bg-surface-container flex-shrink-0 shadow-sm">
+<img class="w-full h-full object-cover" data-alt="Orthodontic braces model clear aligners demonstration in dental studio, professional aesthetic lighting, macro shot of teeth smile, teal and white medical tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRF1Z-o2TFg4NhrY4582G5bkfSNhlCtnKgd8JcErTglbjJQTZKXLGlQFLdep2y_6vJajJL7KwTmVSQZ351HR7vjJPYciTODxlR6LOOLpZ7V-KcgGAGD0uFd10qmpgQxvAvFyMlQ46UArnIFD367-R0wMqvUBk1UXdqWryVFSGts-5fj_pWDWkcrtpI2vavDE13lTOP1gLvDttzty3O14I8EcxSOYhReCNDutqcG9bl"/>
+<span class="absolute bottom-1 right-1 bg-inverse-surface/80 text-inverse-on-surface font-label-sm text-[10px] px-1 rounded font-bold">0:28</span>
+</div>
+</td>
+<td class="py-3.5 px-space-md max-w-xs">
+<div class="font-label-lg text-label-lg font-semibold text-on-surface line-clamp-1">Tại sao không nên niềng răng giá rẻ kém uy tín?</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Chỉnh nha • Cảnh báo biến chứng</span>
+</td>
+<td class="py-3.5 px-space-md">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-container-highest text-on-surface font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]">graphic_eq</span> TikTok
+                </span>
+</td>
+<td class="py-3.5 px-space-md">
+<div class="font-medium">Hoàng Khang</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Team Motion Design</div>
+</td>
+<td class="py-3.5 px-space-md font-label-sm text-label-sm text-on-surface-variant">09/07/2024</td>
+<td class="py-3.5 px-space-md text-right font-headline-sm text-headline-sm font-bold text-on-surface">114.2K</td>
+<td class="py-3.5 px-space-md text-right font-medium">0:21s</td>
+<td class="py-3.5 px-space-md text-right font-headline-sm text-headline-sm text-secondary font-bold">34.8%</td>
+<td class="py-3.5 px-space-md text-right">
+<div class="font-medium">8,950</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">610 cmt • 420 share</div>
+</td>
+<td class="py-3.5 px-space-md text-right">
+<span class="font-headline-sm text-headline-sm text-primary font-bold">41</span>
+<div class="font-body-sm text-body-sm text-secondary font-medium">24 SĐT</div>
+</td>
+<td class="py-3.5 px-space-lg text-center">
+<span class="px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold">
+                  Top View Toàn Hệ Thống
+                </span>
+</td>
+</tr>
+<!-- Row 3: YouTube Shorts Implant -->
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="py-3.5 px-space-lg">
+<div class="relative w-20 h-12 rounded-lg overflow-hidden bg-surface-container flex-shrink-0 shadow-sm">
+<img class="w-full h-full object-cover" data-alt="Senior dentist demonstrating titanium dental implant screw fixture with digital 3D model, clean white clinic background, medical clarity, soft shadows." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCAVlrLOArPZSBuojZakzLPACZ4-W-mEUwfbV589RdabnmB3T5Ifw2UnBYIda5iBMGn7WnOHeo3ANCLcR1r13baWIihDSO5qTR-TGjv_ym6Ks8plWRKrlFD5w7HWj3JdzL87FTOqeU59oxhFf9HxQr5RVsiv5bZgE_R9M7HiUXFnb5ZFmBitD0erViOaeWPT5_lx-Dh-SKHzKRKPyGpGaA7YF_3HyP3h8v2E3Bd_0lm"/>
+<span class="absolute bottom-1 right-1 bg-inverse-surface/80 text-inverse-on-surface font-label-sm text-[10px] px-1 rounded font-bold">0:52</span>
+</div>
+</td>
+<td class="py-3.5 px-space-md max-w-xs">
+<div class="font-label-lg text-label-lg font-semibold text-on-surface line-clamp-1">Trồng răng Implant có đau như lời đồn không?</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Cấy ghép Implant • Giải đáp thắc mắc</span>
+</td>
+<td class="py-3.5 px-space-md">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]">smart_display</span> Shorts
+                </span>
+</td>
+<td class="py-3.5 px-space-md">
+<div class="font-medium">Quốc Bảo</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">BS. Nguyễn Quang Tiến</div>
+</td>
+<td class="py-3.5 px-space-md font-label-sm text-label-sm text-on-surface-variant">12/07/2024</td>
+<td class="py-3.5 px-space-md text-right font-headline-sm text-headline-sm font-bold text-on-surface">32.6K</td>
+<td class="py-3.5 px-space-md text-right font-medium">0:36s</td>
+<td class="py-3.5 px-space-md text-right font-headline-sm text-headline-sm text-secondary font-bold">41.5%</td>
+<td class="py-3.5 px-space-md text-right">
+<div class="font-medium">1,820</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">148 cmt • 52 share</div>
+</td>
+<td class="py-3.5 px-space-md text-right">
+<span class="font-headline-sm text-headline-sm text-primary font-bold">19</span>
+<div class="font-body-sm text-body-sm text-secondary font-medium">14 SĐT</div>
+</td>
+<td class="py-3.5 px-space-lg text-center">
+<span class="px-2.5 py-1 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm font-semibold">
+                  Tỷ lệ xem trọn vẹn cao
+                </span>
+</td>
+</tr>
+<!-- Row 4: Long-form Doctor Video -->
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="py-3.5 px-space-lg">
+<div class="relative w-20 h-12 rounded-lg overflow-hidden bg-surface-container flex-shrink-0 shadow-sm">
+<img class="w-full h-full object-cover" data-alt="Two dental surgeons in sterile operating scrub attire discussing CT cone beam radiograph scan of jaw bone, state of the art dental hospital room, warm clinical illumination." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJJfXYQQx7RqjWvufFWmsq6FDOWZce5zM05YMAJ7aOj7v6kRzYXDT-JG6pGRdO4_AHbcXZSNsaR3fwID6RNU2BeTJgq077Rd9T_qlDjtQpiiEjJAad1Q2_-OXWdi7XynCJjkDkyivYLxMd5cple7JUATqyQxM7g3btUiXpSZWJX-08NK5fTkVlJWnRxhNeYfD8AbWB61LSXCjP1mFqbyUO_OgW5lCa9-GvuRE41Yqy"/>
+<span class="absolute bottom-1 right-1 bg-inverse-surface/80 text-inverse-on-surface font-label-sm text-[10px] px-1 rounded font-bold">4:12</span>
+</div>
+</td>
+<td class="py-3.5 px-space-md max-w-xs">
+<div class="font-label-lg text-label-lg font-semibold text-on-surface line-clamp-1">Quy trình phẫu thuật hàm hô móm kết hợp niềng</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Phẫu thuật hàm mặt • Chuyên sâu BS</span>
+</td>
+<td class="py-3.5 px-space-md">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]">medical_services</span> Video Dài &gt;3p
+                </span>
+</td>
+<td class="py-3.5 px-space-md">
+<div class="font-medium">Minh Thư</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">ThS. BS. Chuyên khoa</div>
+</td>
+<td class="py-3.5 px-space-md font-label-sm text-label-sm text-on-surface-variant">18/07/2024</td>
+<td class="py-3.5 px-space-md text-right font-headline-sm text-headline-sm font-bold text-on-surface">5.8K</td>
+<td class="py-3.5 px-space-md text-right font-medium">2:45s</td>
+<td class="py-3.5 px-space-md text-right font-headline-sm text-headline-sm text-on-surface font-bold">21.4%</td>
+<td class="py-3.5 px-space-md text-right">
+<div class="font-medium">680</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">92 cmt • 44 share</div>
+</td>
+<td class="py-3.5 px-space-md text-right">
+<span class="font-headline-sm text-headline-sm text-tertiary font-bold">8</span>
+<div class="font-body-sm text-body-sm text-secondary font-medium">8 SĐT VIP</div>
+</td>
+<td class="py-3.5 px-space-lg text-center">
+<span class="px-2.5 py-1 rounded-full bg-tertiary-fixed-dim text-on-tertiary-fixed-variant font-label-sm text-label-sm font-semibold">
+                  Giá trị đơn cao (Hàm mặt)
+                </span>
+</td>
+</tr>
+<!-- Row 5: Reel cần tối ưu hook -->
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="py-3.5 px-space-lg">
+<div class="relative w-20 h-12 rounded-lg overflow-hidden bg-surface-container flex-shrink-0 shadow-sm">
+<img class="w-full h-full object-cover" data-alt="Dental hygienist performing teeth whitening bleaching procedure with ultraviolet curing light on patient, bright medical aesthetics, clean composition." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA0gaFAjVRICeb6KPLgw2hojaXgLXgHsOhi741kMIIUOqY55c6QbOK8XKA2hi9r_3KQ_A1P9-igaUplZI6sQeVSEavs5Gjj7Db3QaxBnQtX1SG3Bez9HtJrDjHDgQGC7g4P0CVE6-mYjMsuj5tN7G3zNAXoozqJcxIYwCL-WzSYjOLAEO80fYxwQRQeWzOtgOdV3HQArVyg2OD3q_GRa1Ikckmh_f4tZVKTd6AgpUge"/>
+<span class="absolute bottom-1 right-1 bg-inverse-surface/80 text-inverse-on-surface font-label-sm text-[10px] px-1 rounded font-bold">0:35</span>
+</div>
+</td>
+<td class="py-3.5 px-space-md max-w-xs">
+<div class="font-label-lg text-label-lg font-semibold text-on-surface line-clamp-1">Tẩy trắng răng Laser Whitening chỉ 45 phút</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Nha khoa thẩm mỹ • Khuyến mãi hè</span>
+</td>
+<td class="py-3.5 px-space-md">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]">play_circle</span> FB Reels
+                </span>
+</td>
+<td class="py-3.5 px-space-md">
+<div class="font-medium">Quốc Bảo</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Kênh CS Quận 5</div>
+</td>
+<td class="py-3.5 px-space-md font-label-sm text-label-sm text-on-surface-variant">22/07/2024</td>
+<td class="py-3.5 px-space-md text-right font-headline-sm text-headline-sm font-bold text-on-surface">18.2K</td>
+<td class="py-3.5 px-space-md text-right font-medium">0:14s</td>
+<td class="py-3.5 px-space-md text-right font-headline-sm text-headline-sm text-error font-bold">14.2%</td>
+<td class="py-3.5 px-space-md text-right">
+<div class="font-medium">420</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">36 cmt • 11 share</div>
+</td>
+<td class="py-3.5 px-space-md text-right">
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">11</span>
+<div class="font-body-sm text-body-sm text-secondary font-medium">5 SĐT</div>
+</td>
+<td class="py-3.5 px-space-lg text-center">
+<span class="px-2.5 py-1 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm font-semibold">
+                  Drop 3s cao • Cần đổi Hook
+                </span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Table Footer / Pagination -->
+<div class="p-space-md bg-surface-container-low flex flex-col sm:flex-row items-center justify-between gap-3 text-on-surface-variant font-label-sm text-label-sm">
+<div class="flex items-center gap-2">
+<span>Hiển thị 1 - 5 trên <strong>64 video</strong> đã xuất bản trong kỳ</span>
+</div>
+<div class="flex items-center gap-1.5">
+<button class="w-8 h-8 rounded-lg bg-surface-container-lowest flex items-center justify-center text-on-surface hover:bg-surface-container transition-colors disabled:opacity-40" disabled="">
+<span class="material-symbols-outlined text-[18px]">chevron_left</span>
+</button>
+<button class="w-8 h-8 rounded-lg bg-primary text-on-primary font-bold flex items-center justify-center">1</button>
+<button class="w-8 h-8 rounded-lg bg-surface-container-lowest text-on-surface hover:bg-surface-container flex items-center justify-center font-medium">2</button>
+<button class="w-8 h-8 rounded-lg bg-surface-container-lowest text-on-surface hover:bg-surface-container flex items-center justify-center font-medium">3</button>
+<span class="px-1 text-on-surface-variant">...</span>
+<button class="w-8 h-8 rounded-lg bg-surface-container-lowest text-on-surface hover:bg-surface-container flex items-center justify-center font-medium">13</button>
+<button class="w-8 h-8 rounded-lg bg-surface-container-lowest flex items-center justify-center text-on-surface hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-[18px]">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div></main></div>
+</body></html>

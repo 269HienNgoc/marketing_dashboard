@@ -1,0 +1,264 @@
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/500.css";
+@import "@fontsource/inter/600.css";
+@import "@fontsource/plus-jakarta-sans/600.css";
+@import "@fontsource/plus-jakarta-sans/700.css";
+@import "tailwindcss/theme.css" layer(theme);
+@import "./tokens.css";
+
+/*
+ * Trang đăng nhập wp-login.php (markup của WP + panel trái từ inc/login.php).
+ * Viết CSS thường (không @layer) để thắng login.min.css của WP. Token: tokens.css.
+ */
+:root {
+  --mkt-radius: 8px;
+}
+
+html, body.login { background: var(--color-surface); }
+
+body.login {
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  font-family: var(--font-sans);
+  font-size: 14px;
+  color: var(--color-on-surface);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ---------- Panel trái ---------- */
+.mkt-login-aside { display: none; }
+
+@media (min-width: 1024px) {
+  .mkt-login-aside {
+    flex: 0 0 46%;
+    max-width: 640px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 2rem;
+    padding: 2.5rem 3rem;
+    color: #fff;
+    background:
+      radial-gradient(circle at 85% 15%, rgba(255,255,255,.14), transparent 40%),
+      radial-gradient(circle at 10% 90%, rgba(16,185,129,.28), transparent 45%),
+      linear-gradient(150deg, var(--color-primary) 0%, var(--color-primary-container) 100%);
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    box-sizing: border-box;
+  }
+}
+
+.mkt-login-aside__brand {
+  display: flex; align-items: center; gap: .75rem;
+  font-family: var(--font-headline-sm); font-weight: 700; font-size: 18px;
+}
+.mkt-login-aside__brand .mkt-logo-mark,
+.mkt-login-aside__brand .mkt-logo-img {
+  width: 44px; height: 44px; border-radius: 10px;
+  background: #fff; color: var(--color-primary);
+  display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+}
+.mkt-login-aside__brand .mkt-logo-img { padding: 4px; box-sizing: border-box; }
+
+.mkt-login-aside__body { max-width: 460px; }
+.mkt-login-aside__eyebrow {
+  margin: 0 0 .75rem; font-size: 12px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; opacity: .8;
+}
+.mkt-login-aside__title {
+  margin: 0 0 1rem; color: #fff;
+  font-family: var(--font-display-lg); font-size: 34px; line-height: 42px; font-weight: 700; letter-spacing: -.02em;
+}
+.mkt-login-aside__lead { margin: 0 0 2rem; font-size: 16px; line-height: 24px; opacity: .88; }
+.mkt-login-aside__list { list-style: none; margin: 0; padding: 0; display: grid; gap: .875rem; }
+.mkt-login-aside__list li { display: flex; align-items: center; gap: .75rem; font-size: 14px; line-height: 20px; }
+.mkt-login-aside__icon {
+  width: 36px; height: 36px; border-radius: var(--mkt-radius); flex-shrink: 0;
+  display: inline-flex; align-items: center; justify-content: center;
+  background: rgba(255,255,255,.16); box-shadow: inset 0 0 0 1px rgba(255,255,255,.2);
+}
+.mkt-login-aside__foot { margin: 0; font-size: 12px; opacity: .7; }
+
+/* ---------- Cột form ---------- */
+body.login #login {
+  flex: 1 1 auto;
+  width: auto;
+  max-width: none;
+  margin: 0;
+  padding: 2rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  box-sizing: border-box;
+}
+body.login #login > * { width: 100%; max-width: 400px; margin-left: auto; margin-right: auto; box-sizing: border-box; }
+
+/* Logo + tên site trên form */
+body.login h1.wp-login-logo { margin-bottom: 1.5rem; }
+body.login h1.wp-login-logo a {
+  background: none; width: auto; height: auto; margin: 0; text-indent: 0; overflow: visible;
+  display: flex; flex-direction: column; align-items: center; gap: .75rem;
+  font-family: var(--font-headline-md); font-size: 20px; line-height: 26px; font-weight: 700;
+  color: var(--color-on-surface); text-decoration: none;
+}
+body.login h1.wp-login-logo a:focus { box-shadow: none; outline: 2px solid var(--color-primary); outline-offset: 4px; border-radius: 4px; }
+body.login .mkt-login-logo.mkt-logo-mark,
+body.login .mkt-login-logo.mkt-logo-img {
+  width: 56px; height: 56px; border-radius: 12px;
+  display: inline-flex; align-items: center; justify-content: center;
+  background: var(--color-primary); color: #fff;
+  box-shadow: 0 4px 14px rgba(0, 97, 148, .25);
+}
+body.login .mkt-login-logo.mkt-logo-img { background: #fff; padding: 4px; box-sizing: border-box; box-shadow: 0 1px 8px rgba(0,0,0,.06); }
+@media (min-width: 1024px) {
+  /* Desktop: panel trái đã có logo → trên form chỉ còn tiêu đề */
+  body.login:not(.interim-login) .mkt-login-logo { display: none; }
+  body.login:not(.interim-login) h1.wp-login-logo a { align-items: flex-start; font-size: 24px; line-height: 30px; }
+  body.login:not(.interim-login) h1.wp-login-logo a::after {
+    content: "Đăng nhập để xem báo cáo";
+    font-family: var(--font-sans); font-size: 14px; line-height: 20px; font-weight: 400;
+    color: var(--color-on-surface-variant); margin-top: -.5rem;
+  }
+  body.login.login-action-lostpassword h1.wp-login-logo a::after,
+  body.login.login-action-rp h1.wp-login-logo a::after,
+  body.login.login-action-resetpass h1.wp-login-logo a::after { content: none; }
+}
+
+/* Form */
+body.login form {
+  margin: 0;
+  padding: 1.5rem;
+  background: var(--color-surface-container-lowest);
+  border: 1px solid var(--color-surface-container-high);
+  border-radius: 12px;
+  box-shadow: 0 1px 8px rgba(0,0,0,.04);
+  overflow: visible;
+}
+body.login form p,
+body.login form .user-pass-wrap,
+body.login form .wp-pwd { margin-bottom: 1rem; }
+body.login label {
+  display: inline-block; margin-bottom: .375rem;
+  font-size: 14px; line-height: 20px; font-weight: 500; color: var(--color-on-surface);
+}
+body.login form .input,
+body.login input[type="text"],
+body.login input[type="email"],
+body.login input[type="password"] {
+  width: 100%;
+  min-height: 44px;
+  margin: 0;
+  padding: .625rem .875rem;
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 20px;
+  color: var(--color-on-surface);
+  background: #fff;
+  border: 1px solid var(--color-outline-variant);
+  border-radius: var(--mkt-radius);
+  box-shadow: none;
+  transition: border-color .15s, box-shadow .15s;
+}
+body.login #login form .input:focus,
+body.login #login form input[type="text"]:focus,
+body.login #login form input[type="password"]:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(0, 97, 148, .18);
+  outline: none;
+}
+body.login .wp-pwd { position: relative; }
+body.login .wp-pwd .input { padding-right: 2.75rem; }
+body.login .button.wp-hide-pw {
+  height: 44px; min-height: 44px; width: 2.5rem; min-width: 2.5rem;
+  top: 0; right: 0; color: var(--color-on-surface-variant);
+}
+body.login .button.wp-hide-pw:focus { box-shadow: 0 0 0 2px var(--color-primary); border-radius: var(--mkt-radius); }
+body.login .button.wp-hide-pw .dashicons { top: .5rem; }
+
+body.login .forgetmenot { float: none; display: flex; align-items: center; gap: .375rem; margin-bottom: 1.25rem; }
+body.login .forgetmenot label { margin: 0; font-weight: 400; color: var(--color-on-surface-variant); }
+body.login input[type="checkbox"] {
+  width: 18px; height: 18px; margin: 0; border-radius: 4px; border-color: var(--color-outline-variant); box-shadow: none;
+}
+body.login input[type="checkbox"]:checked { background: var(--color-primary); border-color: var(--color-primary); }
+body.login input[type="checkbox"]:checked::before {
+  content: ""; width: 100%; height: 100%; margin: 0; display: block;
+  background: no-repeat center / 12px url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23fff' d='M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z'/%3E%3C/svg%3E");
+}
+body.login input[type="checkbox"]:focus { box-shadow: 0 0 0 2px rgba(0,97,148,.3); }
+body.login .forgetmenot button,
+body.login .remember-me-help { color: var(--color-outline); }
+
+/* Nút */
+body.login .submit { clear: both; display: block; margin: 0; padding: 0; }
+body.login .button-primary,
+body.login .button.button-large.button-primary {
+  float: none; width: 100%;
+  min-height: 44px; height: auto; padding: .625rem 1rem;
+  font-family: var(--font-sans); font-size: 15px; line-height: 20px; font-weight: 600;
+  color: #fff; text-shadow: none;
+  background: var(--color-primary); border: 0; border-radius: var(--mkt-radius);
+  box-shadow: 0 1px 2px rgba(0,0,0,.08);
+  transition: background-color .15s;
+}
+body.login .button-primary:hover { background: var(--color-on-primary-fixed-variant); color: #fff; }
+body.login .button-primary:focus { background: var(--color-on-primary-fixed-variant); box-shadow: 0 0 0 3px rgba(0,97,148,.3); }
+body.login .button-primary:disabled { opacity: .5; }
+body.login .button:not(.button-primary):not(.wp-hide-pw) {
+  min-height: 40px; padding: .5rem .875rem; border-radius: var(--mkt-radius);
+  color: var(--color-primary); border-color: var(--color-outline-variant); background: #fff;
+}
+body.login .reset-pass-submit { display: flex; flex-direction: column-reverse; gap: .5rem; }
+body.login .reset-pass-submit .button { width: 100%; margin: 0; float: none; }
+
+/* Mật khẩu mới: thanh độ mạnh */
+body.login #pass-strength-result {
+  width: 100%; margin: .5rem 0 0; padding: .375rem .5rem; box-sizing: border-box;
+  border-radius: 6px; font-size: 13px; font-weight: 500;
+}
+body.login .pw-weak { margin-top: .5rem; }
+body.login .description.indicator-hint { font-size: 12px; color: var(--color-on-surface-variant); margin: .5rem 0 1rem; }
+
+/* Thông báo */
+body.login .notice,
+body.login .message,
+body.login #login_error {
+  margin: 0 auto 1rem;
+  padding: .75rem 1rem;
+  font-size: 14px; line-height: 20px;
+  border: 0; border-left: 4px solid var(--color-primary);
+  border-radius: var(--mkt-radius);
+  background: var(--color-primary-fixed);
+  color: var(--color-on-primary-fixed);
+  box-shadow: none;
+}
+body.login #login_error,
+body.login .notice-error {
+  border-left-color: var(--color-error);
+  background: var(--color-error-container);
+  color: var(--color-on-error-container);
+}
+body.login .notice-success { border-left-color: var(--color-secondary); background: #d1fae5; color: var(--color-on-secondary-fixed); }
+body.login .notice p, body.login .message p { margin: 0; }
+body.login #login_error a, body.login .message a { color: inherit; font-weight: 600; }
+
+/* Link dưới form */
+body.login #nav {
+  margin: 1.25rem auto 0; padding: 0; text-align: center;
+  font-size: 14px; color: var(--color-outline);
+}
+body.login #nav a, body.login #backtoblog a {
+  color: var(--color-primary); font-weight: 500; text-decoration: none;
+}
+body.login #nav a:hover { color: var(--color-on-primary-fixed-variant); text-decoration: underline; }
+body.login #backtoblog:empty, body.login #backtoblog { display: none; }
+body.login .privacy-policy-page-link { display: none; }
+
+/* Popup đăng nhập lại trong wp-admin */
+body.login.interim-login { display: block; min-height: 0; }
+body.login.interim-login #login { padding: 1rem; }
+
+@media (max-width: 480px) {
+  body.login form { padding: 1.25rem 1rem; }
+}

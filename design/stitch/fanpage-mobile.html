@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"outline-variant":"#bfc7d2","on-primary-fixed":"#001d31","on-error-container":"#93000a","inverse-on-surface":"#eef0ff","on-secondary-fixed":"#002113","primary-fixed":"#cce5ff","primary":"#006194","surface-container-highest":"#dae2fd","surface-tint":"#006398","tertiary-fixed":"#ffddb8","tertiary-fixed-dim":"#ffb95f","surface-container-high":"#e2e7ff","outline":"#707881","primary-fixed-dim":"#93ccff","on-tertiary":"#ffffff","on-tertiary-container":"#fffbff","inverse-primary":"#93ccff","secondary":"#006c49","on-surface-variant":"#3f4850","surface-variant":"#dae2fd","inverse-surface":"#283044","surface":"#faf8ff","primary-container":"#007bb9","tertiary":"#825100","secondary-fixed":"#6ffbbe","on-background":"#131b2e","secondary-fixed-dim":"#4edea3","on-tertiary-fixed-variant":"#653e00","surface-container-lowest":"#ffffff","tertiary-container":"#a36700","on-error":"#ffffff","on-primary-fixed-variant":"#004b73","background":"#faf8ff","error":"#ba1a1a","on-tertiary-fixed":"#2a1700","surface-container-low":"#f2f3ff","secondary-container":"#6cf8bb","on-secondary":"#ffffff","surface-dim":"#d2d9f4","on-secondary-fixed-variant":"#005236","surface-bright":"#faf8ff","on-primary":"#ffffff","surface-container":"#eaedff","on-surface":"#131b2e","error-container":"#ffdad6","on-secondary-container":"#00714d","on-primary-container":"#fdfcff"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"gutter":"0.75rem","space-md":"0.75rem","space-lg":"1rem","space-xs":"0.25rem","space-sm":"0.5rem","margin":"1rem","space-xl":"1.5rem"},"fontFamily":{"headline-sm":["Plus Jakarta Sans"],"label-lg":["Inter"],"kpi-value":["Plus Jakarta Sans"],"headline-lg":["Plus Jakarta Sans"],"label-md":["Inter"],"display-lg-mobile":["Plus Jakarta Sans"],"headline-md":["Plus Jakarta Sans"],"body-sm":["Inter"],"label-sm":["Inter"],"body-md":["Inter"],"body-lg":["Inter"],"display-lg":["Plus Jakarta Sans"]},"fontSize":{"headline-sm":["16px",{"lineHeight":"22px","fontWeight":"600"}],"label-lg":["14px",{"lineHeight":"20px","fontWeight":"500"}],"kpi-value":["28px",{"lineHeight":"34px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-lg":["24px",{"lineHeight":"30px","letterSpacing":"-0.015em","fontWeight":"600"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.01em","fontWeight":"500"}],"display-lg-mobile":["26px",{"lineHeight":"32px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-md":["20px",{"lineHeight":"26px","letterSpacing":"-0.01em","fontWeight":"600"}],"body-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.03em","fontWeight":"600"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"display-lg":["32px",{"lineHeight":"38px","letterSpacing":"-0.02em","fontWeight":"700"}]}}}};</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface text-on-surface font-body-md flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl pt-safe shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-margin flex items-center justify-between gap-space-sm"><div class="flex flex-col min-w-0"><span class="font-headline-sm text-headline-sm text-on-surface truncate">RHMSG • Đăng Lưu</span><span class="font-label-sm text-label-sm text-on-surface-variant truncate">Tang Truong</span></div><div class="flex items-center gap-space-sm shrink-0"><button class="h-11 px-space-md rounded-full bg-surface-container-lowest text-on-surface font-label-md text-label-md flex items-center gap-space-xs shadow-[0_1px_4px_rgba(0,0,0,0.04)] hover:bg-surface-container-low transition-colors" type="button"><span class="material-symbols-outlined text-[16px] text-primary">calendar_today</span><span>Tháng hiện tại</span></button><a aria-label="Nhân sự &amp; Tài khoản" class="w-11 h-11 flex items-center justify-center rounded-full hover:bg-surface-container-low transition-colors" data-path="nhan-su" href="#"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></a></div></div></header><main class="flex flex-col relative w-full px-margin pt-16 pb-24 bg-surface flex-1"><div class="flex flex-col w-full gap-space-lg pb-space-xl">
+<!-- Platform Filter Pills -->
+<div class="flex items-center gap-space-sm overflow-x-auto py-space-xs -mx-margin px-margin" id="platform-filters">
+<button class="platform-pill shrink-0 h-9 px-space-md rounded-full bg-primary text-on-primary font-label-md text-label-md flex items-center gap-space-xs shadow-sm transition-all active:scale-95" data-platform="all" type="button">
+<span class="material-symbols-outlined text-[16px]">apps</span>
+<span>Tất cả</span>
+</button>
+<button class="platform-pill shrink-0 h-9 px-space-md rounded-full bg-surface-container-lowest text-on-surface font-label-md text-label-md flex items-center gap-space-xs shadow-sm hover:bg-surface-container-low transition-all active:scale-95" data-platform="facebook" type="button">
+<span class="material-symbols-outlined text-[16px] text-primary">public</span>
+<span>Facebook</span>
+</button>
+<button class="platform-pill shrink-0 h-9 px-space-md rounded-full bg-surface-container-lowest text-on-surface font-label-md text-label-md flex items-center gap-space-xs shadow-sm hover:bg-surface-container-low transition-all active:scale-95" data-platform="instagram" type="button">
+<span class="material-symbols-outlined text-[16px] text-tertiary">photo_camera</span>
+<span>Instagram</span>
+</button>
+<button class="platform-pill shrink-0 h-9 px-space-md rounded-full bg-surface-container-lowest text-on-surface font-label-md text-label-md flex items-center gap-space-xs shadow-sm hover:bg-surface-container-low transition-all active:scale-95" data-platform="tiktok" type="button">
+<span class="material-symbols-outlined text-[16px] text-on-surface">music_note</span>
+<span>TikTok</span>
+</button>
+<button class="platform-pill shrink-0 h-9 px-space-md rounded-full bg-surface-container-lowest text-on-surface font-label-md text-label-md flex items-center gap-space-xs shadow-sm hover:bg-surface-container-low transition-all active:scale-95" data-platform="youtube" type="button">
+<span class="material-symbols-outlined text-[16px] text-error">play_circle</span>
+<span>YouTube</span>
+</button>
+<button class="platform-pill shrink-0 h-9 px-space-md rounded-full bg-surface-container-lowest text-on-surface font-label-md text-label-md flex items-center gap-space-xs shadow-sm hover:bg-surface-container-low transition-all active:scale-95" data-platform="zalo" type="button">
+<span class="material-symbols-outlined text-[16px] text-primary-container">chat</span>
+<span>Zalo OA</span>
+</button>
+</div>
+<!-- Period Selector & Quick Summary -->
+<div class="flex items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-xs bg-surface-container-low p-1 rounded-full" id="period-toggle">
+<button class="period-btn px-space-md py-1.5 rounded-full font-label-md text-label-md text-on-surface-variant transition-all" data-period="day" type="button">Ngày</button>
+<button class="period-btn px-space-md py-1.5 rounded-full font-label-md text-label-md text-on-surface-variant transition-all" data-period="week" type="button">Tuần</button>
+<button class="period-btn px-space-md py-1.5 rounded-full font-label-md text-label-md bg-surface-container-lowest text-primary shadow-sm font-semibold transition-all" data-period="month" type="button">Tháng</button>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Cập nhật: Hôm nay, 09:45</span>
+</div>
+<!-- Hero KPI Card: Followers hiện tại & Net Growth -->
+<div class="relative overflow-hidden rounded-xl bg-surface-container-lowest p-space-lg shadow-sm">
+<div class="absolute inset-0 bg-gradient-to-br from-primary/5 via-transparent to-secondary/5 pointer-events-none"></div>
+<div class="relative flex flex-col gap-space-md">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-md text-label-md text-on-surface-variant">Followers hiện tại</span>
+<div class="flex items-baseline gap-space-sm">
+<span class="font-kpi-value text-kpi-value text-on-surface tabular-nums" id="kpi-total-followers">142,850</span>
+<span class="inline-flex items-center gap-0.5 px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[13px]">trending_up</span>
+<span id="kpi-growth-rate">+4.39%</span>
+</span>
+</div>
+</div>
+<div class="w-10 h-10 rounded-xl bg-primary-fixed flex items-center justify-center text-on-primary-fixed shrink-0">
+<span class="material-symbols-outlined text-[22px]" style="font-variation-settings: 'FILL' 1;">groups</span>
+</div>
+</div>
+<!-- 3-Column Sub-metrics: New, Unfollows, Net -->
+<div class="grid grid-cols-3 gap-space-sm pt-space-xs">
+<div class="rounded-lg bg-surface-container-low p-space-sm flex flex-col gap-0.5">
+<span class="font-label-sm text-label-sm text-on-surface-variant truncate">Tăng mới</span>
+<span class="font-headline-sm text-headline-sm text-secondary tabular-nums" id="kpi-new-followers">+6,420</span>
+</div>
+<div class="rounded-lg bg-surface-container-low p-space-sm flex flex-col gap-0.5">
+<span class="font-label-sm text-label-sm text-on-surface-variant truncate">Bỏ theo dõi</span>
+<span class="font-headline-sm text-headline-sm text-error tabular-nums" id="kpi-unfollows">-410</span>
+</div>
+<div class="rounded-lg bg-secondary-container/60 p-space-sm flex flex-col gap-0.5">
+<span class="font-label-sm text-label-sm text-on-secondary-container truncate">Tăng ròng</span>
+<span class="font-headline-sm text-headline-sm text-on-secondary-container font-bold tabular-nums" id="kpi-net-growth">+6,010</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Reach & Engagement Cards (3-up compact grid) -->
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Chỉ số tiếp cận</h2>
+<span class="font-label-sm text-label-sm text-primary">Toàn hệ thống</span>
+</div>
+<div class="grid grid-cols-3 gap-space-sm">
+<div class="rounded-xl bg-surface-container-lowest p-space-md shadow-sm flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant truncate">Page Reach</span>
+<span class="material-symbols-outlined text-[16px] text-primary">visibility</span>
+</div>
+<span class="font-headline-md text-headline-md text-on-surface tabular-nums">485.2K</span>
+<span class="inline-flex items-center gap-0.5 text-secondary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[12px]">arrow_upward</span>
+<span>12.4%</span>
+</span>
+</div>
+<div class="rounded-xl bg-surface-container-lowest p-space-md shadow-sm flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant truncate">Impressions</span>
+<span class="material-symbols-outlined text-[16px] text-primary-container">stacked_bar_chart</span>
+</div>
+<span class="font-headline-md text-headline-md text-on-surface tabular-nums">892.4K</span>
+<span class="inline-flex items-center gap-0.5 text-secondary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[12px]">arrow_upward</span>
+<span>8.7%</span>
+</span>
+</div>
+<div class="rounded-xl bg-surface-container-lowest p-space-md shadow-sm flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant truncate">Page Visits</span>
+<span class="material-symbols-outlined text-[16px] text-tertiary">touch_app</span>
+</div>
+<span class="font-headline-md text-headline-md text-on-surface tabular-nums">24.1K</span>
+<span class="inline-flex items-center gap-0.5 text-secondary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[12px]">arrow_upward</span>
+<span>5.2%</span>
+</span>
+</div>
+</div>
+</div>
+<!-- Net Follower Growth Chart -->
+<div class="rounded-xl bg-surface-container-lowest p-space-lg shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between gap-space-sm">
+<div class="flex flex-col">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Biểu đồ tăng trưởng Followers ròng</h2>
+<span class="font-body-sm text-body-sm text-on-surface-variant" id="chart-subtitle">Theo tháng (6 tháng gần nhất)</span>
+</div>
+<div class="flex items-center gap-space-xs px-2.5 py-1 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span>Ròng</span>
+</div>
+</div>
+<!-- Lightweight Inline SVG Area/Bar Chart -->
+<div class="w-full h-44 relative" id="growth-chart-container">
+<svg class="w-full h-full overflow-visible" id="growth-svg" viewbox="0 0 320 140">
+<defs>
+<lineargradient id="growthGrad" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#006194" stop-opacity="0.28"></stop>
+<stop offset="100%" stop-color="#006194" stop-opacity="0.0"></stop>
+</lineargradient>
+</defs>
+<!-- Horizontal Guide Lines -->
+<line stroke="#dae2fd" stroke-dasharray="3 3" stroke-width="1" x1="0" x2="320" y1="20" y2="20"></line>
+<line stroke="#dae2fd" stroke-dasharray="3 3" stroke-width="1" x1="0" x2="320" y1="60" y2="60"></line>
+<line stroke="#dae2fd" stroke-dasharray="3 3" stroke-width="1" x1="0" x2="320" y1="100" y2="100"></line>
+<!-- Area & Line -->
+<path d="M 15 95 L 72 82 L 129 68 L 186 74 L 243 44 L 300 22 L 300 120 L 15 120 Z" fill="url(#growthGrad)" id="chart-area"></path>
+<path d="M 15 95 L 72 82 L 129 68 L 186 74 L 243 44 L 300 22" fill="none" id="chart-line" stroke="#006194" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"></path>
+<!-- Data Points -->
+<g fill="#ffffff" id="chart-points" stroke="#006194" stroke-width="2.5">
+<circle cx="15" cy="95" r="4"></circle>
+<circle cx="72" cy="82" r="4"></circle>
+<circle cx="129" cy="68" r="4"></circle>
+<circle cx="186" cy="74" r="4"></circle>
+<circle cx="243" cy="44" r="4"></circle>
+<circle cx="300" cy="22" fill="#006c49" r="5" stroke="#ffffff" stroke-width="2"></circle>
+</g>
+<!-- X-Axis Labels -->
+<g class="font-label-sm text-label-sm" fill="#3f4850" font-size="10" id="chart-labels" text-anchor="middle">
+<text x="15" y="135">T10</text>
+<text x="72" y="135">T11</text>
+<text x="129" y="135">T12</text>
+<text x="186" y="135">T1</text>
+<text x="243" y="135">T2</text>
+<text fill="#006194" font-weight="600" x="300" y="135">T3</text>
+</g>
+</svg>
+</div>
+</div>
+<!-- Fanpage Growth Leaderboard -->
+<div class="rounded-xl bg-surface-container-lowest p-space-lg shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between gap-space-sm">
+<div class="flex flex-col">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Xếp hạng Fanpage</h2>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Theo tốc độ phát triển tháng này</span>
+</div>
+<span class="material-symbols-outlined text-[20px] text-primary">leaderboard</span>
+</div>
+<div class="flex flex-col gap-space-md">
+<!-- Rank 1 -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-8 h-8 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center font-label-md text-label-md font-bold shrink-0">1</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-lg text-label-lg text-on-surface truncate">Nha khoa Đăng Lưu</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">68,420 followers • +3,320 ròng</span>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm shrink-0">+5.1%</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container-low overflow-hidden">
+<div class="h-full rounded-full bg-secondary" style="width: 92%"></div>
+</div>
+</div>
+<!-- Rank 2 -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-8 h-8 rounded-full bg-primary-fixed text-on-primary-fixed flex items-center justify-center font-label-md text-label-md font-bold shrink-0">2</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-lg text-label-lg text-on-surface truncate">RHMSG</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">42,180 followers • +1,540 ròng</span>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm shrink-0">+3.8%</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container-low overflow-hidden">
+<div class="h-full rounded-full bg-primary" style="width: 74%"></div>
+</div>
+</div>
+<!-- Rank 3 -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-8 h-8 rounded-full bg-surface-container-high text-on-surface flex items-center justify-center font-label-md text-label-md font-bold shrink-0">3</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-lg text-label-lg text-on-surface truncate">Bệnh viện Thẩm mỹ Đăng Lưu</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">21,950 followers • +760 ròng</span>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm shrink-0">+3.5%</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container-low overflow-hidden">
+<div class="h-full rounded-full bg-primary-container" style="width: 66%"></div>
+</div>
+</div>
+<!-- Rank 4 -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-8 h-8 rounded-full bg-surface-container-low text-on-surface-variant flex items-center justify-center font-label-md text-label-md font-bold shrink-0">4</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-lg text-label-lg text-on-surface truncate">RHMSG Academy</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">10,300 followers • +390 ròng</span>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm shrink-0">+2.9%</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container-low overflow-hidden">
+<div class="h-full rounded-full bg-outline" style="width: 52%"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script>
+  (function() {
+    const platformData = {
+      all: { total: '142,850', rate: '+4.39%', newF: '+6,420', unF: '-410', net: '+6,010' },
+      facebook: { total: '84,320', rate: '+4.12%', newF: '+3,580', unF: '-210', net: '+3,370' },
+      instagram: { total: '24,150', rate: '+5.40%', newF: '+1,320', unF: '-85', net: '+1,235' },
+      tiktok: { total: '19,840', rate: '+6.15%', newF: '+1,210', unF: '-65', net: '+1,145' },
+      youtube: { total: '9,120', rate: '+2.30%', newF: '+220', unF: '-30', net: '+190' },
+      zalo: { total: '5,420', rate: '+1.45%', newF: '+90', unF: '-20', net: '+70' }
+    };
+
+    const periodCharts = {
+      day: {
+        subtitle: 'Theo ngày (7 ngày gần nhất)',
+        labels: ['T2', 'T3', 'T4', 'T5', 'T6', 'T7'],
+        line: 'M 15 88 L 72 76 L 129 90 L 186 58 L 243 42 L 300 28',
+        area: 'M 15 88 L 72 76 L 129 90 L 186 58 L 243 42 L 300 28 L 300 120 L 15 120 Z',
+        points: [[15,88],[72,76],[129,90],[186,58],[243,42],[300,28]]
+      },
+      week: {
+        subtitle: 'Theo tuần (6 tuần gần nhất)',
+        labels: ['Tuần 1', 'Tuần 2', 'Tuần 3', 'Tuần 4', 'Tuần 5', 'Tuần 6'],
+        line: 'M 15 102 L 72 86 L 129 72 L 186 64 L 243 38 L 300 20',
+        area: 'M 15 102 L 72 86 L 129 72 L 186 64 L 243 38 L 300 20 L 300 120 L 15 120 Z',
+        points: [[15,102],[72,86],[129,72],[186,64],[243,38],[300,20]]
+      },
+      month: {
+        subtitle: 'Theo tháng (6 tháng gần nhất)',
+        labels: ['T10', 'T11', 'T12', 'T1', 'T2', 'T3'],
+        line: 'M 15 95 L 72 82 L 129 68 L 186 74 L 243 44 L 300 22',
+        area: 'M 15 95 L 72 82 L 129 68 L 186 74 L 243 44 L 300 22 L 300 120 L 15 120 Z',
+        points: [[15,95],[72,82],[129,68],[186,74],[243,44],[300,22]]
+      }
+    };
+
+    const pills = document.querySelectorAll('.platform-pill');
+    pills.forEach(pill => {
+      pill.addEventListener('click', () => {
+        pills.forEach(p => {
+          p.classList.remove('bg-primary', 'text-on-primary');
+          p.classList.add('bg-surface-container-lowest', 'text-on-surface');
+        });
+        pill.classList.remove('bg-surface-container-lowest', 'text-on-surface');
+        pill.classList.add('bg-primary', 'text-on-primary');
+
+        const data = platformData[pill.dataset.platform] || platformData.all;
+        document.getElementById('kpi-total-followers').textContent = data.total;
+        document.getElementById('kpi-growth-rate').textContent = data.rate;
+        document.getElementById('kpi-new-followers').textContent = data.newF;
+        document.getElementById('kpi-unfollows').textContent = data.unF;
+        document.getElementById('kpi-net-growth').textContent = data.net;
+      });
+    });
+
+    const periodBtns = document.querySelectorAll('.period-btn');
+    periodBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        periodBtns.forEach(b => {
+          b.classList.remove('bg-surface-container-lowest', 'text-primary', 'shadow-sm', 'font-semibold');
+          b.classList.add('text-on-surface-variant');
+        });
+        btn.classList.remove('text-on-surface-variant');
+        btn.classList.add('bg-surface-container-lowest', 'text-primary', 'shadow-sm', 'font-semibold');
+
+        const chart = periodCharts[btn.dataset.period] || periodCharts.month;
+        document.getElementById('chart-subtitle').textContent = chart.subtitle;
+        document.getElementById('chart-line').setAttribute('d', chart.line);
+        document.getElementById('chart-area').setAttribute('d', chart.area);
+
+        const circles = document.querySelectorAll('#chart-points circle');
+        chart.points.forEach((pt, idx) => {
+          if (circles[idx]) {
+            circles[idx].setAttribute('cx', pt[0]);
+            circles[idx].setAttribute('cy', pt[1]);
+          }
+        });
+
+        const texts = document.querySelectorAll('#chart-labels text');
+        chart.labels.forEach((lbl, idx) => {
+          if (texts[idx]) texts[idx].textContent = lbl;
+        });
+      });
+    });
+  })();
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-1px_8px_rgba(0,0,0,0.04)]" data-active-classes="text-primary font-semibold"><div class="flex justify-around items-center h-16 px-space-xs"><a class="flex flex-col items-center justify-center gap-space-xs min-w-[44px] min-h-[44px] flex-1 text-on-surface-variant hover:text-on-surface transition-colors" data-path="tong-quan" href="#"><span class="material-symbols-outlined text-[22px]">dashboard</span><span class="font-label-sm text-label-sm truncate">Tổng quan</span></a><a aria-current="page" class="flex flex-col items-center justify-center gap-space-xs min-w-[44px] min-h-[44px] flex-1 transition-colors text-primary font-semibold" data-path="tang-truong" href="#"><span class="material-symbols-outlined text-[22px]">trending_up</span><span class="font-label-sm text-label-sm truncate">Tăng trưởng</span></a><a class="flex flex-col items-center justify-center gap-space-xs min-w-[44px] min-h-[44px] flex-1 text-on-surface-variant hover:text-on-surface transition-colors" data-path="noi-dung" href="#"><span class="material-symbols-outlined text-[22px]">video_library</span><span class="font-label-sm text-label-sm truncate">Nội dung</span></a><a class="flex flex-col items-center justify-center gap-space-xs min-w-[44px] min-h-[44px] flex-1 text-on-surface-variant hover:text-on-surface transition-colors" data-path="quang-cao" href="#"><span class="material-symbols-outlined text-[22px]">campaign</span><span class="font-label-sm text-label-sm truncate">Quảng cáo</span></a><a class="flex flex-col items-center justify-center gap-space-xs min-w-[44px] min-h-[44px] flex-1 text-on-surface-variant hover:text-on-surface transition-colors" data-path="inbox-hen" href="#"><span class="material-symbols-outlined text-[22px]">chat_bubble</span><span class="font-label-sm text-label-sm truncate">Inbox &amp; Hẹn</span></a></div></nav></body></html>

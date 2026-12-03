@@ -1,0 +1,29 @@
+@import "tailwindcss" source(none);
+@import "./tokens.css";
+
+/* Chỉ quét file của theme (bỏ qua node_modules, design/stitch). */
+@source "../../inc";
+@source "../../templates";
+@source "../../template-parts";
+@source "../js";
+
+@layer base {
+  html, body { margin: 0; padding: 0; }
+  body { overscroll-behavior: none; }
+  [x-cloak] { display: none !important; }
+  button { cursor: pointer; }
+}
+
+@layer components {
+  .mkt-card {
+    @apply bg-surface-container-lowest rounded-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] p-space-lg;
+  }
+  .mkt-skeleton {
+    @apply animate-pulse bg-surface-container rounded-md;
+  }
+}
+
+.material-symbols-outlined {
+  font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+  line-height: 1;
+}

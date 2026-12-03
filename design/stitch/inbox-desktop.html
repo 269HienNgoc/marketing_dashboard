@@ -1,0 +1,863 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"on-surface-variant":"#3f4850","inverse-surface":"#283044","background":"#faf8ff","on-surface":"#131b2e","on-background":"#131b2e","primary-container":"#007bb9","outline":"#707881","tertiary-fixed-dim":"#ffb95f","primary":"#006194","on-secondary-fixed":"#002113","surface-container-high":"#e2e7ff","surface-container-highest":"#dae2fd","primary-fixed":"#cce5ff","on-tertiary-fixed-variant":"#653e00","on-primary-fixed":"#001d31","outline-variant":"#bfc7d2","secondary-fixed-dim":"#4edea3","secondary":"#006c49","surface-variant":"#dae2fd","on-tertiary-container":"#fffbff","surface-container-lowest":"#ffffff","error-container":"#ffdad6","on-tertiary":"#ffffff","on-error":"#ffffff","on-error-container":"#93000a","inverse-on-surface":"#eef0ff","on-secondary-fixed-variant":"#005236","on-primary-container":"#fdfcff","on-secondary-container":"#00714d","on-primary":"#ffffff","error":"#ba1a1a","on-primary-fixed-variant":"#004b73","surface-tint":"#006398","surface":"#faf8ff","secondary-fixed":"#6ffbbe","tertiary":"#825100","tertiary-fixed":"#ffddb8","on-tertiary-fixed":"#2a1700","tertiary-container":"#a36700","secondary-container":"#6cf8bb","surface-dim":"#d2d9f4","surface-container-low":"#f2f3ff","surface-container":"#eaedff","surface-bright":"#faf8ff","inverse-primary":"#93ccff","primary-fixed-dim":"#93ccff","on-secondary":"#ffffff"},borderRadius:{DEFAULT:"0.25rem",lg:"0.5rem",xl:"0.75rem",full:"9999px"},spacing:{gutter:"0.75rem",margin:"1rem","space-md":"0.75rem","space-sm":"0.5rem","space-lg":"1rem","space-xs":"0.25rem","space-xl":"1.5rem"},fontFamily:{"body-lg":["Inter"],"label-sm":["Inter"],"label-lg":["Inter"],"headline-md":["Plus Jakarta Sans"],"headline-lg":["Plus Jakarta Sans"],"kpi-value":["Plus Jakarta Sans"],"body-sm":["Inter"],"body-md":["Inter"],"headline-sm":["Plus Jakarta Sans"],"display-lg":["Plus Jakarta Sans"],"display-lg-mobile":["Plus Jakarta Sans"],"label-md":["Inter"]},fontSize:{"body-lg":["16px",{lineHeight:"24px",fontWeight:"400"}],"label-sm":["11px",{lineHeight:"14px",letterSpacing:"0.03em",fontWeight:"600"}],"label-lg":["14px",{lineHeight:"20px",fontWeight:"500"}],"headline-md":["20px",{lineHeight:"26px",letterSpacing:"-0.01em",fontWeight:"600"}],"headline-lg":["24px",{lineHeight:"30px",letterSpacing:"-0.015em",fontWeight:"600"}],"kpi-value":["28px",{lineHeight:"34px",letterSpacing:"-0.02em",fontWeight:"700"}],"body-sm":["12px",{lineHeight:"16px",fontWeight:"400"}],"body-md":["14px",{lineHeight:"20px",fontWeight:"400"}],"headline-sm":["16px",{lineHeight:"22px",fontWeight:"600"}],"display-lg":["32px",{lineHeight:"38px",letterSpacing:"-0.02em",fontWeight:"700"}],"display-lg-mobile":["26px",{lineHeight:"32px",letterSpacing:"-0.02em",fontWeight:"700"}],"label-md":["12px",{lineHeight:"16px",letterSpacing:"0.01em",fontWeight:"500"}]}}}}</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-screen w-72 bg-surface-container-lowest shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-50 flex flex-col justify-between"><div class="flex flex-col flex-1 overflow-y-auto"><div class="p-space-lg flex items-center gap-3 bg-surface-container-lowest"><div class="w-10 h-10 rounded-lg bg-primary flex items-center justify-center text-on-primary shadow-sm flex-shrink-0"><span class="material-symbols-outlined text-[24px]">local_hospital</span></div><div class="flex flex-col min-w-0"><span class="font-headline-sm text-headline-sm text-on-surface truncate">RHMSG &amp; Đăng Lưu</span><span class="font-label-sm text-label-sm text-on-surface-variant truncate">Hệ thống Quản trị &amp; CRM</span></div></div><div class="px-space-md pb-space-md"><div class="bg-surface-container-low rounded-lg p-space-sm flex items-center justify-between cursor-pointer hover:bg-surface-container transition-colors"><div class="flex items-center gap-2 min-w-0"><span class="material-symbols-outlined text-primary text-[20px] flex-shrink-0">domain</span><div class="flex flex-col min-w-0"><span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Cơ sở / Nhãn hàng</span><span class="font-label-lg text-label-lg text-on-surface truncate font-semibold">Tất cả thương hiệu</span></div></div><span class="material-symbols-outlined text-on-surface-variant text-[20px]">unfold_more</span></div></div><nav class="flex-1 px-space-md space-y-1" data-active-classes="bg-primary-container text-on-primary-container font-semibold shadow-sm"><a class="flex items-center gap-3 px-space-md py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="tong-quan" href="#"><span class="material-symbols-outlined text-[20px]">dashboard</span><span class="truncate">Tổng quan</span></a><a class="flex items-center gap-3 px-space-md py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="tang-truong-fanpage" href="#"><span class="material-symbols-outlined text-[20px]">trending_up</span><span class="truncate">Tăng trưởng Fanpage</span></a><a class="flex items-center gap-3 px-space-md py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="hieu-qua-noi-dung" href="#"><span class="material-symbols-outlined text-[20px]">article</span><span class="truncate">Hiệu quả Nội dung</span></a><a class="flex items-center gap-3 px-space-md py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="hieu-qua-video" href="#"><span class="material-symbols-outlined text-[20px]">smart_display</span><span class="truncate">Hiệu quả Video</span></a><a class="flex items-center gap-3 px-space-md py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="hieu-qua-quang-cao" href="#"><span class="material-symbols-outlined text-[20px]">campaign</span><span class="truncate">Hiệu quả Quảng cáo</span></a><a class="flex items-center gap-3 px-space-md py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="inbox-dat-hen" href="#"><span class="material-symbols-outlined text-[20px]">chat</span><span class="truncate">Inbox &amp; Đặt hẹn</span></a><a class="flex items-center gap-3 px-space-md py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="hieu-suat-quan-tri-vien" href="#"><span class="material-symbols-outlined text-[20px]">badge</span><span class="truncate">Hiệu suất Quản trị viên</span></a><a class="flex items-center gap-3 px-space-md py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="chi-tiet-chien-dich" href="#"><span class="material-symbols-outlined text-[20px]">insights</span><span class="truncate">Chi tiết Chiến dịch</span></a></nav></div><div class="p-space-md bg-surface-container-low mx-space-md mb-space-md rounded-lg flex items-center justify-between"><div class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-secondary-fixed-dim animate-pulse"></span><span class="font-label-sm text-label-sm text-on-surface-variant font-medium">Pancake v3.4.1 Connected</span></div><span class="material-symbols-outlined text-on-surface-variant text-[18px]">cloud_done</span></div></aside><div class="pl-72 flex flex-col min-h-screen"><header class="fixed top-0 left-72 right-0 h-16 bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 px-gutter flex items-center justify-between"><div class="flex items-center gap-space-md flex-1 max-w-xl"><div class="relative w-full max-w-sm"><span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant text-[20px]">search</span><input class="w-full pl-10 pr-4 py-2 bg-surface-container-low rounded-lg text-on-surface placeholder-on-surface-variant text-body-sm font-body-sm outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary transition-all" placeholder="Tìm kiếm chiến dịch, bác sĩ, cơ sở..." type="text"/></div><div class="hidden xl:flex items-center gap-2 px-3 py-1.5 bg-secondary-container/40 rounded-full text-on-secondary-container"><span class="material-symbols-outlined text-[16px]">sync</span><span class="font-label-sm text-label-sm font-semibold">Meta Ads &amp; Pancake: Đã đồng bộ</span></div></div><div class="flex items-center gap-space-md"><div class="flex items-center gap-2 px-3 py-2 bg-surface-container-low rounded-lg text-on-surface hover:bg-surface-container transition-colors cursor-pointer"><span class="material-symbols-outlined text-primary text-[20px]">calendar_today</span><span class="font-label-lg text-label-lg font-medium">Tháng hiện tại: 01/07/2024 - 31/07/2024</span><span class="material-symbols-outlined text-on-surface-variant text-[18px]">arrow_drop_down</span></div><button class="w-9 h-9 rounded-lg flex items-center justify-center text-on-surface-variant hover:bg-surface-container transition-colors relative"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-2 right-2 w-2 h-2 rounded-full bg-error"></span></button><div class="h-6 w-px bg-outline-variant/40"></div><div class="flex items-center gap-3 pl-1"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><div class="hidden md:flex flex-col text-left"><span class="font-label-lg text-label-lg font-semibold text-on-surface leading-tight">BS. Quản trị viên</span><span class="font-label-sm text-label-sm text-on-surface-variant leading-tight">Giám đốc Marketing</span></div></div></div></header><main class="w-full pt-16 bg-surface min-h-screen"><div class="flex flex-col w-full">
+<!-- Ensure sidebar active link is marked correctly for this page -->
+<script>
+    (function() {
+      const activeLink = document.querySelector('aside nav a[data-path="inbox-dat-hen"]');
+      if (activeLink) {
+        document.querySelectorAll('aside nav a').forEach(el => {
+          el.className = "flex items-center gap-3 px-space-md py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg text-label-lg";
+        });
+        activeLink.className = "flex items-center gap-3 px-space-md py-2.5 rounded-lg bg-primary-container text-on-primary-container font-semibold shadow-sm font-label-lg text-label-lg";
+      }
+    })();
+  </script>
+<!-- Main Viewport Container -->
+<div class="p-space-lg lg:p-space-xl space-y-space-xl">
+<!-- 1. Header & Controls -->
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-lg bg-surface-container-lowest p-space-lg rounded-xl shadow-sm">
+<div class="space-y-1.5 min-w-0">
+<!-- Breadcrumbs -->
+<div class="flex items-center gap-2 text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider">
+<span>Vận hành CRM</span>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span class="text-primary font-semibold">Inbox &amp; Đặt hẹn</span>
+<span class="inline-flex items-center gap-1.5 ml-2 px-2.5 py-0.5 rounded-full bg-secondary-container/40 text-on-secondary-container font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+            Pancake Live Sync v3.4.1 (TB &lt; 3.2 phút)
+          </span>
+</div>
+<!-- Main Title & Subtitle -->
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">
+          Trung tâm Inbox &amp; Quản trị Lịch hẹn (Pancake CRM Hub)
+        </h1>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Báo cáo tiếp nhận hội thoại, đo lường tốc độ phản hồi, tỷ lệ thu thập SĐT và hiệu suất chuyển đổi cuộc hẹn khám lâm sàng.
+        </p>
+</div>
+<!-- Action Tools -->
+<div class="flex flex-wrap items-center gap-space-sm flex-shrink-0">
+<!-- Source Selector -->
+<div class="relative">
+<select class="appearance-none bg-surface-container-low text-on-surface font-label-lg text-label-lg pl-3 pr-8 py-2 rounded-lg cursor-pointer hover:bg-surface-container transition-colors outline-none focus:ring-2 focus:ring-primary" id="sourceFilter">
+<option value="all">Nguồn: Tất cả nguồn</option>
+<option value="ads">Meta Ads &amp; TikTok Ads</option>
+<option value="organic">Organic Posts</option>
+<option value="hotline">Hotline &amp; Web Chat</option>
+<option value="remarketing">Re-marketing Pancake</option>
+</select>
+<span class="material-symbols-outlined pointer-events-none absolute right-2.5 top-1/2 -translate-y-1/2 text-on-surface-variant text-[18px]">expand_more</span>
+</div>
+<!-- Secondary Action: Scenario Config -->
+<button class="flex items-center gap-1.5 px-3 py-2 bg-surface-container-low hover:bg-surface-container text-on-surface font-label-lg text-label-lg rounded-lg transition-colors shadow-sm">
+<span class="material-symbols-outlined text-[18px] text-primary">smart_toy</span>
+<span>Kịch bản Bot</span>
+</button>
+<!-- Secondary Action: Export -->
+<button class="flex items-center gap-1.5 px-3 py-2 bg-surface-container-low hover:bg-surface-container text-on-surface font-label-lg text-label-lg rounded-lg transition-colors shadow-sm">
+<span class="material-symbols-outlined text-[18px] text-primary">file_download</span>
+<span>Xuất lịch hẹn</span>
+</button>
+<!-- Primary Action: Open Pancake -->
+<a class="flex items-center gap-1.5 px-4 py-2 bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg rounded-lg transition-colors shadow-sm shadow-primary/20" href="https://pancake.vn" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]">open_in_new</span>
+<span>Mở Pancake Web App</span>
+</a>
+</div>
+</div>
+<!-- 2. KPI Banner Grid (4 Major Operational Metric Cards) -->
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-space-lg">
+<!-- KPI 1: Inbox tiếp nhận -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col justify-between relative overflow-hidden group hover:shadow-md transition-shadow">
+<div class="flex items-start justify-between">
+<div class="space-y-1">
+<span class="font-label-md text-label-md text-on-surface-variant">Tổng Inbox mới tiếp nhận</span>
+<div class="flex items-baseline gap-2">
+<span class="font-kpi-value text-kpi-value text-on-surface">1,240</span>
+<span class="text-body-sm font-body-sm text-on-surface-variant">hội thoại</span>
+</div>
+</div>
+<div class="w-10 h-10 rounded-lg bg-surface-container-high text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[22px]">all_inbox</span>
+</div>
+</div>
+<div class="mt-4 pt-3 bg-surface-container-low/60 -mx-space-lg -mb-space-lg px-space-lg py-2.5 flex items-center justify-between text-body-sm font-body-sm">
+<div class="flex items-center gap-1 text-secondary font-semibold">
+<span class="material-symbols-outlined text-[16px]">arrow_upward</span>
+<span>+14.2% MoM</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span>Tốc độ: <strong class="text-on-surface">3.2m</strong></span>
+<span>•</span>
+<span class="text-secondary font-medium">94.2% ≤ 5m</span>
+</div>
+</div>
+</div>
+<!-- KPI 2: Thu SĐT & Chi phí/SĐT -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col justify-between relative overflow-hidden group hover:shadow-md transition-shadow">
+<div class="flex items-start justify-between">
+<div class="space-y-1">
+<span class="font-label-md text-label-md text-on-surface-variant">Inbox thu được Số điện thoại</span>
+<div class="flex items-baseline gap-2">
+<span class="font-kpi-value text-kpi-value text-on-surface">682</span>
+<span class="text-body-sm font-body-sm text-on-surface-variant">lead SĐT</span>
+</div>
+</div>
+<div class="w-10 h-10 rounded-lg bg-secondary-fixed/50 text-secondary flex items-center justify-center">
+<span class="material-symbols-outlined text-[22px]">contact_phone</span>
+</div>
+</div>
+<div class="mt-4 pt-3 bg-surface-container-low/60 -mx-space-lg -mb-space-lg px-space-lg py-2.5 flex items-center justify-between text-body-sm font-body-sm">
+<div class="flex items-center gap-1.5">
+<span class="px-2 py-0.5 rounded-full bg-secondary/10 text-secondary font-label-sm text-label-sm font-semibold">Phone Rate 55.0%</span>
+<span class="text-on-surface-variant font-label-sm text-label-sm">(KPI &gt; 50%)</span>
+</div>
+<span class="text-on-surface font-semibold text-body-sm font-body-sm">125,200 đ / SĐT</span>
+</div>
+</div>
+<!-- KPI 3: Cuộc hẹn & Tỷ lệ có mặt -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col justify-between relative overflow-hidden group hover:shadow-md transition-shadow">
+<div class="flex items-start justify-between">
+<div class="space-y-1">
+<span class="font-label-md text-label-md text-on-surface-variant">Lịch hẹn khám xác nhận</span>
+<div class="flex items-baseline gap-2">
+<span class="font-kpi-value text-kpi-value text-on-surface">223</span>
+<span class="text-body-sm font-body-sm text-on-surface-variant">lịch hẹn</span>
+</div>
+</div>
+<div class="w-10 h-10 rounded-lg bg-tertiary-fixed/50 text-tertiary flex items-center justify-center">
+<span class="material-symbols-outlined text-[22px]">event_available</span>
+</div>
+</div>
+<div class="mt-4 pt-3 bg-surface-container-low/60 -mx-space-lg -mb-space-lg px-space-lg py-2.5 flex items-center justify-between text-body-sm font-body-sm">
+<div class="flex items-center gap-1 text-secondary font-semibold">
+<span class="material-symbols-outlined text-[16px]">trending_up</span>
+<span>+24.5% MoM</span>
+</div>
+<div class="flex items-center gap-1.5 text-on-surface">
+<span>Đã đến: <strong class="text-primary font-semibold">189 ca</strong></span>
+<span class="text-label-sm font-label-sm text-on-surface-variant">(84.7%)</span>
+</div>
+</div>
+</div>
+<!-- KPI 4: Tỷ lệ Chuyển đổi Khám lâm sàng -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col justify-between relative overflow-hidden group hover:shadow-md transition-shadow">
+<div class="flex items-start justify-between">
+<div class="space-y-1">
+<span class="font-label-md text-label-md text-on-surface-variant">Tỷ lệ Chuyển đổi Hẹn khám</span>
+<div class="flex items-baseline gap-2">
+<span class="font-kpi-value text-kpi-value text-on-surface">18.0%</span>
+<span class="text-body-sm font-body-sm text-on-surface-variant">/ tổng Inbox</span>
+</div>
+</div>
+<div class="w-10 h-10 rounded-lg bg-surface-container-high text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[22px]">verified</span>
+</div>
+</div>
+<div class="mt-4 pt-3 bg-surface-container-low/60 -mx-space-lg -mb-space-lg px-space-lg py-2.5 flex items-center justify-between text-body-sm font-body-sm">
+<span class="px-2 py-0.5 rounded-full bg-primary/10 text-primary font-label-sm text-label-sm font-semibold">Vượt mục tiêu +3.0%</span>
+<span class="text-on-surface-variant text-label-sm font-label-sm">Chuyển ≤7 ngày: <strong class="text-on-surface">19.4%</strong></span>
+</div>
+</div>
+</div>
+<!-- 3. Tri-Column Deep Analytical Section -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-start">
+<!-- Column 1 (30% -> col-span-12 xl:col-span-4): Platform Breakdown -->
+<div class="lg:col-span-12 xl:col-span-4 bg-surface-container-lowest p-space-lg rounded-xl shadow-sm space-y-space-lg">
+<div class="flex items-center justify-between">
+<div class="space-y-0.5">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Phân rã Kênh Hội thoại</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Volume &amp; Tỷ lệ lấy số điện thoại (Phone Rate)</p>
+</div>
+<span class="material-symbols-outlined text-primary text-[20px]">donut_large</span>
+</div>
+<!-- Visual Mini Stacked Overview (Inline SVG) -->
+<div class="p-space-md bg-surface-container-low rounded-lg space-y-2">
+<div class="flex justify-between items-center text-label-sm font-label-sm">
+<span class="text-on-surface-variant">Tỷ trọng lưu lượng</span>
+<span class="font-semibold text-on-surface">1,240 Inbox (100%)</span>
+</div>
+<div class="w-full h-3 rounded-full overflow-hidden flex bg-surface-container-highest">
+<div class="bg-primary h-full" style="width: 58.1%;" title="Facebook 58.1%"></div>
+<div class="bg-secondary h-full" style="width: 22.6%;" title="TikTok 22.6%"></div>
+<div class="bg-primary-container h-full" style="width: 12.9%;" title="Zalo OA 12.9%"></div>
+<div class="bg-tertiary-container h-full" style="width: 6.4%;" title="Instagram 6.4%"></div>
+</div>
+<div class="flex items-center justify-between text-label-sm font-label-sm pt-1">
+<span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-primary inline-block"></span>FB 58%</span>
+<span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-secondary inline-block"></span>TikTok 23%</span>
+<span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-primary-container inline-block"></span>Zalo 13%</span>
+<span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-tertiary-container inline-block"></span>IG 6%</span>
+</div>
+</div>
+<!-- Channels Detail List -->
+<div class="space-y-space-md">
+<!-- Facebook -->
+<div class="p-3 bg-surface rounded-lg space-y-2 hover:bg-surface-container-low transition-colors">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2.5">
+<div class="w-7 h-7 rounded-full bg-primary/10 text-primary flex items-center justify-center font-bold text-[13px]">
+                  f
+                </div>
+<div>
+<h3 class="font-label-lg text-label-lg font-semibold text-on-surface">Facebook Messenger</h3>
+<span class="font-body-sm text-body-sm text-on-surface-variant">720 Inbox (58.1%)</span>
+</div>
+</div>
+<div class="text-right">
+<span class="font-label-lg text-label-lg font-semibold text-on-surface">138 Hẹn</span>
+<p class="font-label-sm text-label-sm text-secondary font-medium">398 SĐT</p>
+</div>
+</div>
+<!-- Progress for Phone Rate -->
+<div class="space-y-1">
+<div class="flex justify-between text-label-sm font-label-sm text-on-surface-variant">
+<span>Tỷ lệ Phone Rate</span>
+<span class="font-semibold text-on-surface">55.3%</span>
+</div>
+<div class="w-full h-1.5 bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full" style="width: 55.3%"></div>
+</div>
+</div>
+</div>
+<!-- TikTok -->
+<div class="p-3 bg-surface rounded-lg space-y-2 hover:bg-surface-container-low transition-colors">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2.5">
+<div class="w-7 h-7 rounded-full bg-surface-dim text-on-surface flex items-center justify-center font-bold text-[13px]">
+<span class="material-symbols-outlined text-[16px]">play_circle</span>
+</div>
+<div>
+<h3 class="font-label-lg text-label-lg font-semibold text-on-surface">TikTok Shop &amp; Inbox</h3>
+<span class="font-body-sm text-body-sm text-on-surface-variant">280 Inbox (22.6%)</span>
+</div>
+</div>
+<div class="text-right">
+<span class="font-label-lg text-label-lg font-semibold text-on-surface">48 Hẹn</span>
+<p class="font-label-sm text-label-sm text-secondary font-medium">146 SĐT</p>
+</div>
+</div>
+<div class="space-y-1">
+<div class="flex justify-between text-label-sm font-label-sm text-on-surface-variant">
+<span>Tỷ lệ Phone Rate</span>
+<span class="font-semibold text-on-surface">52.1%</span>
+</div>
+<div class="w-full h-1.5 bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-secondary rounded-full" style="width: 52.1%"></div>
+</div>
+</div>
+</div>
+<!-- Zalo OA -->
+<div class="p-3 bg-surface rounded-lg space-y-2 hover:bg-surface-container-low transition-colors">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2.5">
+<div class="w-7 h-7 rounded-full bg-primary-fixed text-primary flex items-center justify-center font-bold text-[13px]">
+                  Z
+                </div>
+<div>
+<h3 class="font-label-lg text-label-lg font-semibold text-on-surface">Zalo Official Account</h3>
+<span class="font-body-sm text-body-sm text-on-surface-variant">160 Inbox (12.9%)</span>
+</div>
+</div>
+<div class="text-right">
+<span class="font-label-lg text-label-lg font-semibold text-on-surface">26 Hẹn</span>
+<p class="font-label-sm text-label-sm text-secondary font-medium">96 SĐT</p>
+</div>
+</div>
+<div class="space-y-1">
+<div class="flex justify-between text-label-sm font-label-sm text-on-surface-variant">
+<span class="text-secondary font-medium flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">star</span> Dẫn đầu chuyển đổi
+                </span>
+<span class="font-semibold text-on-surface">60.0%</span>
+</div>
+<div class="w-full h-1.5 bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-secondary rounded-full" style="width: 60%"></div>
+</div>
+</div>
+</div>
+<!-- Instagram -->
+<div class="p-3 bg-surface rounded-lg space-y-2 hover:bg-surface-container-low transition-colors">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2.5">
+<div class="w-7 h-7 rounded-full bg-tertiary-fixed text-tertiary flex items-center justify-center font-bold text-[13px]">
+                  ig
+                </div>
+<div>
+<h3 class="font-label-lg text-label-lg font-semibold text-on-surface">Instagram Direct</h3>
+<span class="font-body-sm text-body-sm text-on-surface-variant">80 Inbox (6.4%)</span>
+</div>
+</div>
+<div class="text-right">
+<span class="font-label-lg text-label-lg font-semibold text-on-surface">11 Hẹn</span>
+<p class="font-label-sm text-label-sm text-secondary font-medium">42 SĐT</p>
+</div>
+</div>
+<div class="space-y-1">
+<div class="flex justify-between text-label-sm font-label-sm text-on-surface-variant">
+<span>Tỷ lệ Phone Rate</span>
+<span class="font-semibold text-on-surface">52.5%</span>
+</div>
+<div class="w-full h-1.5 bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-tertiary-container rounded-full" style="width: 52.5%"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Column 2 (35% -> col-span-12 xl:col-span-4): Agent Performance -->
+<div class="lg:col-span-12 xl:col-span-4 bg-surface-container-lowest p-space-lg rounded-xl shadow-sm space-y-space-lg">
+<div class="flex items-center justify-between">
+<div class="space-y-0.5">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Hiệu suất Đội ngũ Telesale</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Xử lý Pancake &amp; Chốt lịch hẹn trực tiếp</p>
+</div>
+<span class="material-symbols-outlined text-primary text-[20px]">groups</span>
+</div>
+<!-- Summary Benchmark Strip -->
+<div class="grid grid-cols-2 gap-2 p-space-sm bg-surface-container-low rounded-lg text-center">
+<div class="p-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Thời gian phản hồi TB</span>
+<p class="font-headline-sm text-headline-sm text-on-surface font-bold mt-0.5">2.8 phút</p>
+</div>
+<div class="p-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Tỷ lệ chốt TB đội ngũ</span>
+<p class="font-headline-sm text-headline-sm text-secondary font-bold mt-0.5">17.9%</p>
+</div>
+</div>
+<!-- 4 Key Agents Cards -->
+<div class="space-y-space-md">
+<!-- Agent 1: Nguyễn Minh Anh -->
+<div class="p-3 bg-surface rounded-lg space-y-2.5 hover:bg-surface-container-low transition-colors">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-full bg-primary text-on-primary flex items-center justify-center font-bold text-label-lg font-label-lg">
+                  MA
+                </div>
+<div>
+<div class="flex items-center gap-1.5">
+<h3 class="font-label-lg text-label-lg font-semibold text-on-surface">Nguyễn Minh Anh</h3>
+<span class="px-2 py-0.5 bg-secondary-container/40 text-on-secondary-container font-label-sm text-label-sm rounded-full font-semibold">Xuất sắc</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Phản hồi: <strong class="text-on-surface">1.8 phút</strong></p>
+</div>
+</div>
+<div class="text-right">
+<span class="font-headline-sm text-headline-sm text-secondary font-bold">21.1%</span>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Tỷ lệ chốt</p>
+</div>
+</div>
+<div class="grid grid-cols-3 gap-2 text-center pt-1 text-label-sm font-label-sm">
+<div class="bg-surface-container-low rounded py-1">
+<span class="text-on-surface-variant">342</span>
+<p class="text-on-surface font-semibold">Inbox</p>
+</div>
+<div class="bg-surface-container-low rounded py-1">
+<span class="text-on-surface-variant">205</span>
+<p class="text-on-surface font-semibold">SĐT</p>
+</div>
+<div class="bg-surface-container-low rounded py-1">
+<span class="text-secondary font-semibold">72</span>
+<p class="text-on-surface font-semibold">Hẹn</p>
+</div>
+</div>
+</div>
+<!-- Agent 2: Trần Quốc Bảo -->
+<div class="p-3 bg-surface rounded-lg space-y-2.5 hover:bg-surface-container-low transition-colors">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-full bg-secondary text-on-secondary flex items-center justify-center font-bold text-label-lg font-label-lg">
+                  QB
+                </div>
+<div>
+<div class="flex items-center gap-1.5">
+<h3 class="font-label-lg text-label-lg font-semibold text-on-surface">Trần Quốc Bảo</h3>
+<span class="px-2 py-0.5 bg-surface-container-high text-on-surface font-label-sm text-label-sm rounded-full font-semibold">Đạt chỉ tiêu</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Phản hồi: <strong class="text-on-surface">2.4 phút</strong></p>
+</div>
+</div>
+<div class="text-right">
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">18.7%</span>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Tỷ lệ chốt</p>
+</div>
+</div>
+<div class="grid grid-cols-3 gap-2 text-center pt-1 text-label-sm font-label-sm">
+<div class="bg-surface-container-low rounded py-1">
+<span class="text-on-surface-variant">310</span>
+<p class="text-on-surface font-semibold">Inbox</p>
+</div>
+<div class="bg-surface-container-low rounded py-1">
+<span class="text-on-surface-variant">174</span>
+<p class="text-on-surface font-semibold">SĐT</p>
+</div>
+<div class="bg-surface-container-low rounded py-1">
+<span class="text-primary font-semibold">58</span>
+<p class="text-on-surface font-semibold">Hẹn</p>
+</div>
+</div>
+</div>
+<!-- Agent 3: Lê Thảo Vy -->
+<div class="p-3 bg-surface rounded-lg space-y-2.5 hover:bg-surface-container-low transition-colors">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center font-bold text-label-lg font-label-lg">
+                  TV
+                </div>
+<div>
+<div class="flex items-center gap-1.5">
+<h3 class="font-label-lg text-label-lg font-semibold text-on-surface">Lê Thảo Vy</h3>
+<span class="px-2 py-0.5 bg-surface-container-high text-on-surface font-label-sm text-label-sm rounded-full font-semibold">Ổn định</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Phản hồi: <strong class="text-on-surface">3.1 phút</strong></p>
+</div>
+</div>
+<div class="text-right">
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">17.1%</span>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Tỷ lệ chốt</p>
+</div>
+</div>
+<div class="grid grid-cols-3 gap-2 text-center pt-1 text-label-sm font-label-sm">
+<div class="bg-surface-container-low rounded py-1">
+<span class="text-on-surface-variant">298</span>
+<p class="text-on-surface font-semibold">Inbox</p>
+</div>
+<div class="bg-surface-container-low rounded py-1">
+<span class="text-on-surface-variant">161</span>
+<p class="text-on-surface font-semibold">SĐT</p>
+</div>
+<div class="bg-surface-container-low rounded py-1">
+<span class="text-primary font-semibold">51</span>
+<p class="text-on-surface font-semibold">Hẹn</p>
+</div>
+</div>
+</div>
+<!-- Agent 4: Phạm Gia Huy -->
+<div class="p-3 bg-surface rounded-lg space-y-2.5 hover:bg-surface-container-low transition-colors">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-full bg-surface-container-highest text-on-surface-variant flex items-center justify-center font-bold text-label-lg font-label-lg">
+                  GH
+                </div>
+<div>
+<div class="flex items-center gap-1.5">
+<h3 class="font-label-lg text-label-lg font-semibold text-on-surface">Phạm Gia Huy</h3>
+<span class="px-2 py-0.5 bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm rounded-full font-semibold">Cần đào tạo</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Phản hồi: <strong class="text-error font-medium">4.5 phút</strong></p>
+</div>
+</div>
+<div class="text-right">
+<span class="font-headline-sm text-headline-sm text-tertiary font-bold">14.5%</span>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Tỷ lệ chốt</p>
+</div>
+</div>
+<div class="grid grid-cols-3 gap-2 text-center pt-1 text-label-sm font-label-sm">
+<div class="bg-surface-container-low rounded py-1">
+<span class="text-on-surface-variant">290</span>
+<p class="text-on-surface font-semibold">Inbox</p>
+</div>
+<div class="bg-surface-container-low rounded py-1">
+<span class="text-on-surface-variant">142</span>
+<p class="text-on-surface font-semibold">SĐT</p>
+</div>
+<div class="bg-surface-container-low rounded py-1">
+<span class="text-tertiary font-semibold">42</span>
+<p class="text-on-surface font-semibold">Hẹn</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Column 3 (35% -> col-span-12 xl:col-span-4): Campaign Attribution -->
+<div class="lg:col-span-12 xl:col-span-4 bg-surface-container-lowest p-space-lg rounded-xl shadow-sm space-y-space-lg">
+<div class="flex items-center justify-between">
+<div class="space-y-0.5">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Quy thuộc Chiến dịch &amp; Kịch bản</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Hiệu quả phễu lead từ Ads vào Pancake Bot</p>
+</div>
+<span class="material-symbols-outlined text-primary text-[20px]">hub</span>
+</div>
+<div class="space-y-space-md">
+<!-- Campaign 1 -->
+<div class="p-space-md bg-surface rounded-lg space-y-2 hover:bg-surface-container-low transition-colors">
+<div class="flex items-start justify-between gap-2">
+<div>
+<span class="px-2 py-0.5 rounded-full bg-primary/10 text-primary font-label-sm text-label-sm font-semibold">FB Ads • Chuyển đổi</span>
+<h3 class="font-label-lg text-label-lg font-semibold text-on-surface mt-1">Ưu đãi Niềng răng Mắc cài 2024</h3>
+</div>
+<span class="text-secondary font-semibold font-label-lg text-label-lg">22.4% Chốt</span>
+</div>
+<div class="grid grid-cols-3 gap-2 pt-1 text-center font-label-sm text-label-sm">
+<div class="p-1.5 bg-surface-container-low rounded">
+<p class="text-on-surface-variant">Inbox</p>
+<strong class="text-on-surface">312</strong>
+</div>
+<div class="p-1.5 bg-surface-container-low rounded">
+<p class="text-on-surface-variant">SĐT (60.6%)</p>
+<strong class="text-on-surface">189</strong>
+</div>
+<div class="p-1.5 bg-surface-container-low rounded">
+<p class="text-on-surface-variant">Hẹn thực tế</p>
+<strong class="text-primary">70</strong>
+</div>
+</div>
+</div>
+<!-- Campaign 2 -->
+<div class="p-space-md bg-surface rounded-lg space-y-2 hover:bg-surface-container-low transition-colors">
+<div class="flex items-start justify-between gap-2">
+<div>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-highest text-on-surface font-label-sm text-label-sm font-semibold">TikTok Video • KOL</span>
+<h3 class="font-label-lg text-label-lg font-semibold text-on-surface mt-1">Video Review Bọc răng sứ cùng Bác sĩ</h3>
+</div>
+<span class="text-secondary font-semibold font-label-lg text-label-lg">17.8% Chốt</span>
+</div>
+<div class="grid grid-cols-3 gap-2 pt-1 text-center font-label-sm text-label-sm">
+<div class="p-1.5 bg-surface-container-low rounded">
+<p class="text-on-surface-variant">Inbox</p>
+<strong class="text-on-surface">214</strong>
+</div>
+<div class="p-1.5 bg-surface-container-low rounded">
+<p class="text-on-surface-variant">SĐT (55.1%)</p>
+<strong class="text-on-surface">118</strong>
+</div>
+<div class="p-1.5 bg-surface-container-low rounded">
+<p class="text-on-surface-variant">Hẹn thực tế</p>
+<strong class="text-primary">38</strong>
+</div>
+</div>
+</div>
+<!-- Campaign 3 -->
+<div class="p-space-md bg-surface rounded-lg space-y-2 hover:bg-surface-container-low transition-colors">
+<div class="flex items-start justify-between gap-2">
+<div>
+<span class="px-2 py-0.5 rounded-full bg-secondary-fixed/50 text-secondary font-label-sm text-label-sm font-semibold">Zalo OA • Chăm sóc cũ</span>
+<h3 class="font-label-lg text-label-lg font-semibold text-on-surface mt-1">CSKH Cạo vôi răng &amp; Tái khám định kỳ</h3>
+</div>
+<span class="text-secondary font-semibold font-label-lg text-label-lg">26.3% Chốt</span>
+</div>
+<div class="grid grid-cols-3 gap-2 pt-1 text-center font-label-sm text-label-sm">
+<div class="p-1.5 bg-surface-container-low rounded">
+<p class="text-on-surface-variant">Inbox</p>
+<strong class="text-on-surface">118</strong>
+</div>
+<div class="p-1.5 bg-surface-container-low rounded">
+<p class="text-on-surface-variant">SĐT (69.5%)</p>
+<strong class="text-on-surface">82</strong>
+</div>
+<div class="p-1.5 bg-surface-container-low rounded">
+<p class="text-on-surface-variant">Hẹn thực tế</p>
+<strong class="text-secondary">31</strong>
+</div>
+</div>
+</div>
+<!-- Campaign 4 -->
+<div class="p-space-md bg-surface rounded-lg space-y-2 hover:bg-surface-container-low transition-colors">
+<div class="flex items-start justify-between gap-2">
+<div>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm font-semibold">FB Post • Organic Viral</span>
+<h3 class="font-label-lg text-label-lg font-semibold text-on-surface mt-1">Q&amp;A: Bác sĩ trả lời thắc mắc nhổ răng khôn</h3>
+</div>
+<span class="text-on-surface font-semibold font-label-lg text-label-lg">14.6% Chốt</span>
+</div>
+<div class="grid grid-cols-3 gap-2 pt-1 text-center font-label-sm text-label-sm">
+<div class="p-1.5 bg-surface-container-low rounded">
+<p class="text-on-surface-variant">Inbox</p>
+<strong class="text-on-surface">96</strong>
+</div>
+<div class="p-1.5 bg-surface-container-low rounded">
+<p class="text-on-surface-variant">SĐT (50.0%)</p>
+<strong class="text-on-surface">48</strong>
+</div>
+<div class="p-1.5 bg-surface-container-low rounded">
+<p class="text-on-surface-variant">Hẹn thực tế</p>
+<strong class="text-primary">14</strong>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- 4. Pancake Live Feed Table: Danh sách Cuộc hẹn & Hội thoại Gần nhất -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm space-y-space-md">
+<!-- Table Header & Live Controls -->
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-md pb-2">
+<div>
+<div class="flex items-center gap-2">
+<h2 class="font-headline-md text-headline-md text-on-surface">Luồng Hội thoại &amp; Đặt hẹn Trực tiếp</h2>
+<span class="inline-flex items-center px-2 py-0.5 rounded text-label-sm font-label-sm bg-primary/10 text-primary font-semibold">
+              Live Stream
+            </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Cập nhật theo thời gian thực từ Pancake API với trạng thái khám lâm sàng</p>
+</div>
+<div class="flex flex-wrap items-center gap-space-sm">
+<!-- Search box -->
+<div class="relative w-64">
+<span class="material-symbols-outlined absolute left-2.5 top-1/2 -translate-y-1/2 text-on-surface-variant text-[18px]">search</span>
+<input class="w-full pl-9 pr-3 py-1.5 bg-surface-container-low rounded-lg text-body-sm font-body-sm text-on-surface placeholder-on-surface-variant outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary transition-all" id="searchInput" placeholder="Tìm mã hẹn, tên khách..." type="text"/>
+</div>
+<!-- Status Filter Tabs -->
+<div class="flex items-center bg-surface-container-low p-1 rounded-lg">
+<button class="table-filter-btn px-3 py-1 rounded font-label-sm text-label-sm bg-surface-container-lowest text-primary font-semibold shadow-sm transition-all" onclick="filterTable('all', this)">Tất cả (223)</button>
+<button class="table-filter-btn px-3 py-1 rounded font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface transition-all" onclick="filterTable('arrived', this)">Đã đến khám (189)</button>
+<button class="table-filter-btn px-3 py-1 rounded font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface transition-all" onclick="filterTable('confirmed', this)">Đã xác nhận (24)</button>
+<button class="table-filter-btn px-3 py-1 rounded font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface transition-all" onclick="filterTable('reminded', this)">Đã nhắc lịch (10)</button>
+</div>
+</div>
+</div>
+<!-- Data Table -->
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse" id="appointmentsTable">
+<thead>
+<tr class="bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider">
+<th class="py-3 px-4 rounded-l-lg">Mã hẹn</th>
+<th class="py-3 px-4">Khách hàng</th>
+<th class="py-3 px-4">Kênh &amp; Chiến dịch</th>
+<th class="py-3 px-4">Dịch vụ quan tâm</th>
+<th class="py-3 px-4">Giờ hẹn khám</th>
+<th class="py-3 px-4">Cơ sở khám</th>
+<th class="py-3 px-4">Tư vấn viên</th>
+<th class="py-3 px-4 rounded-r-lg text-right">Trạng thái</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container text-body-sm font-body-sm text-on-surface">
+<!-- Row 1 -->
+<tr class="hover:bg-surface-container-low/60 transition-colors appt-row" data-search="lh-8902 hoang thanh thuy nieng rang" data-status="arrived">
+<td class="py-3.5 px-4 font-mono font-medium text-primary">#LH-8902</td>
+<td class="py-3.5 px-4">
+<div class="font-semibold text-on-surface">Hoàng Thanh Thuỷ</div>
+<div class="text-label-sm font-label-sm text-on-surface-variant font-mono">0912•••482</div>
+</td>
+<td class="py-3.5 px-4">
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-primary inline-block"></span>
+<span class="font-medium">FB Ads Mắc cài</span>
+</div>
+<span class="text-label-sm font-label-sm text-on-surface-variant">Pancake ID: 84920</span>
+</td>
+<td class="py-3.5 px-4">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-primary/10 text-primary font-medium text-label-sm font-label-sm">
+                  Niềng răng mắc cài
+                </span>
+</td>
+<td class="py-3.5 px-4">
+<div class="font-medium text-on-surface">14:30 - Hôm nay</div>
+<div class="text-label-sm font-label-sm text-secondary font-medium">Đã khám lâm sàng</div>
+</td>
+<td class="py-3.5 px-4">
+<div class="font-medium">Đăng Lưu Q.5</div>
+<span class="text-label-sm font-label-sm text-on-surface-variant">Ghế 03 • BS. Hùng</span>
+</td>
+<td class="py-3.5 px-4">
+<span class="font-medium">Nguyễn Minh Anh</span>
+</td>
+<td class="py-3.5 px-4 text-right">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-secondary-container/40 text-on-secondary-container font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> Đã đến khám
+                </span>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="hover:bg-surface-container-low/60 transition-colors appt-row" data-search="lh-8901 pham quoc vinh implant" data-status="confirmed">
+<td class="py-3.5 px-4 font-mono font-medium text-primary">#LH-8901</td>
+<td class="py-3.5 px-4">
+<div class="font-semibold text-on-surface">Phạm Quốc Vinh</div>
+<div class="text-label-sm font-label-sm text-on-surface-variant font-mono">0988•••719</div>
+</td>
+<td class="py-3.5 px-4">
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-secondary inline-block"></span>
+<span class="font-medium">TikTok Trồng Răng</span>
+</div>
+<span class="text-label-sm font-label-sm text-on-surface-variant">Pancake ID: 84918</span>
+</td>
+<td class="py-3.5 px-4">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-surface-container-highest text-on-surface font-medium text-label-sm font-label-sm">
+                  Cấy ghép Implant
+                </span>
+</td>
+<td class="py-3.5 px-4">
+<div class="font-medium text-on-surface">16:00 - Hôm nay</div>
+<div class="text-label-sm font-label-sm text-on-surface-variant">Đã gọi điện xác nhận</div>
+</td>
+<td class="py-3.5 px-4">
+<div class="font-medium">Bình Thạnh</div>
+<span class="text-label-sm font-label-sm text-on-surface-variant">Ghế 01 • BS. Đăng Lưu</span>
+</td>
+<td class="py-3.5 px-4">
+<span class="font-medium">Trần Quốc Bảo</span>
+</td>
+<td class="py-3.5 px-4 text-right">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-primary/10 text-primary font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span> Đã xác nhận
+                </span>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="hover:bg-surface-container-low/60 transition-colors appt-row" data-search="lh-8900 tran tuyet mai boc rang su" data-status="arrived">
+<td class="py-3.5 px-4 font-mono font-medium text-primary">#LH-8900</td>
+<td class="py-3.5 px-4">
+<div class="font-semibold text-on-surface">Trần Tuyết Mai</div>
+<div class="text-label-sm font-label-sm text-on-surface-variant font-mono">0903•••664</div>
+</td>
+<td class="py-3.5 px-4">
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-primary-fixed-dim inline-block"></span>
+<span class="font-medium">Zalo OA CSKH</span>
+</div>
+<span class="text-label-sm font-label-sm text-on-surface-variant">Pancake ID: 84892</span>
+</td>
+<td class="py-3.5 px-4">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-tertiary-fixed text-tertiary font-medium text-label-sm font-label-sm">
+                  Bọc răng sứ Emax
+                </span>
+</td>
+<td class="py-3.5 px-4">
+<div class="font-medium text-on-surface">11:00 - Hôm nay</div>
+<div class="text-label-sm font-label-sm text-secondary font-medium">Hoàn tất tư vấn</div>
+</td>
+<td class="py-3.5 px-4">
+<div class="font-medium">Bệnh viện RHMSG</div>
+<span class="text-label-sm font-label-sm text-on-surface-variant">Phòng Thẩm mỹ 2</span>
+</td>
+<td class="py-3.5 px-4">
+<span class="font-medium">Lê Thảo Vy</span>
+</td>
+<td class="py-3.5 px-4 text-right">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-secondary-container/40 text-on-secondary-container font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> Đã đến khám
+                </span>
+</td>
+</tr>
+<!-- Row 4 -->
+<tr class="hover:bg-surface-container-low/60 transition-colors appt-row" data-search="lh-8899 do duc thinh nho rang khon" data-status="reminded">
+<td class="py-3.5 px-4 font-mono font-medium text-primary">#LH-8899</td>
+<td class="py-3.5 px-4">
+<div class="font-semibold text-on-surface">Đỗ Đức Thịnh</div>
+<div class="text-label-sm font-label-sm text-on-surface-variant font-mono">0977•••521</div>
+</td>
+<td class="py-3.5 px-4">
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-primary inline-block"></span>
+<span class="font-medium">FB Organic Post</span>
+</div>
+<span class="text-label-sm font-label-sm text-on-surface-variant">Pancake ID: 84877</span>
+</td>
+<td class="py-3.5 px-4">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface font-medium text-label-sm font-label-sm">
+                  Nhổ răng khôn Piezotome
+                </span>
+</td>
+<td class="py-3.5 px-4">
+<div class="font-medium text-on-surface">09:00 - Ngày mai</div>
+<div class="text-label-sm font-label-sm text-tertiary font-medium">Đã gửi tin SMS nhắc</div>
+</td>
+<td class="py-3.5 px-4">
+<div class="font-medium">Đăng Lưu Q.5</div>
+<span class="text-label-sm font-label-sm text-on-surface-variant">Tiểu phẫu 01</span>
+</td>
+<td class="py-3.5 px-4">
+<span class="font-medium">Phạm Gia Huy</span>
+</td>
+<td class="py-3.5 px-4 text-right">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-tertiary-fixed text-tertiary font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span> Đã nhắc lịch
+                </span>
+</td>
+</tr>
+<!-- Row 5 -->
+<tr class="hover:bg-surface-container-low/60 transition-colors appt-row" data-search="lh-8898 nguyen ngoc anh nieng invisalign" data-status="confirmed">
+<td class="py-3.5 px-4 font-mono font-medium text-primary">#LH-8898</td>
+<td class="py-3.5 px-4">
+<div class="font-semibold text-on-surface">Nguyễn Ngọc Anh</div>
+<div class="text-label-sm font-label-sm text-on-surface-variant font-mono">0934•••902</div>
+</td>
+<td class="py-3.5 px-4">
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-secondary inline-block"></span>
+<span class="font-medium">TikTok Live Ads</span>
+</div>
+<span class="text-label-sm font-label-sm text-on-surface-variant">Pancake ID: 84860</span>
+</td>
+<td class="py-3.5 px-4">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-primary/10 text-primary font-medium text-label-sm font-label-sm">
+                  Niềng trong suốt Invisalign
+                </span>
+</td>
+<td class="py-3.5 px-4">
+<div class="font-medium text-on-surface">17:15 - Ngày mai</div>
+<div class="text-label-sm font-label-sm text-on-surface-variant">Chờ chụp phim CT ConeBeam</div>
+</td>
+<td class="py-3.5 px-4">
+<div class="font-medium">Bệnh viện RHMSG</div>
+<span class="text-label-sm font-label-sm text-on-surface-variant">Phòng Chỉnh nha 1</span>
+</td>
+<td class="py-3.5 px-4">
+<span class="font-medium">Nguyễn Minh Anh</span>
+</td>
+<td class="py-3.5 px-4 text-right">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-primary/10 text-primary font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span> Đã xác nhận
+                </span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Table Footer / Pagination -->
+<div class="flex items-center justify-between pt-2 text-body-sm font-body-sm text-on-surface-variant">
+<span>Hiển thị <strong>5</strong> trong số <strong>223</strong> cuộc hẹn trong tháng 7/2024</span>
+<div class="flex items-center gap-1">
+<button class="px-2.5 py-1 rounded bg-surface-container-low text-on-surface hover:bg-surface-container transition-colors disabled:opacity-40" disabled="">
+            Trước
+          </button>
+<button class="px-2.5 py-1 rounded bg-primary text-on-primary font-semibold">1</button>
+<button class="px-2.5 py-1 rounded bg-surface-container-low text-on-surface hover:bg-surface-container transition-colors">2</button>
+<button class="px-2.5 py-1 rounded bg-surface-container-low text-on-surface hover:bg-surface-container transition-colors">3</button>
+<span class="px-1 text-on-surface-variant">...</span>
+<button class="px-2.5 py-1 rounded bg-surface-container-low text-on-surface hover:bg-surface-container transition-colors">45</button>
+<button class="px-2.5 py-1 rounded bg-surface-container-low text-on-surface hover:bg-surface-container transition-colors">
+            Sau
+          </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Interactive Client-side Script for Table Filtering & Search -->
+<script>
+    function filterTable(status, buttonElement) {
+      const buttons = document.querySelectorAll('.table-filter-btn');
+      buttons.forEach(btn => {
+        btn.className = 'table-filter-btn px-3 py-1 rounded font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface transition-all';
+      });
+      buttonElement.className = 'table-filter-btn px-3 py-1 rounded font-label-sm text-label-sm bg-surface-container-lowest text-primary font-semibold shadow-sm transition-all';
+
+      const rows = document.querySelectorAll('#appointmentsTable tbody tr');
+      rows.forEach(row => {
+        const rowStatus = row.getAttribute('data-status');
+        if (status === 'all' || rowStatus === status) {
+          row.style.display = '';
+        } else {
+          row.style.display = 'none';
+        }
+      });
+    }
+
+    document.getElementById('searchInput')?.addEventListener('input', function(e) {
+      const keyword = e.target.value.toLowerCase().trim();
+      const rows = document.querySelectorAll('#appointmentsTable tbody tr');
+      rows.forEach(row => {
+        const searchData = row.getAttribute('data-search') || '';
+        if (searchData.includes(keyword)) {
+          row.style.display = '';
+        } else {
+          row.style.display = 'none';
+        }
+      });
+    });
+  </script>
+</div></main></div></body></html>
