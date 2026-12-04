@@ -11,6 +11,7 @@
   1. Hỏi người dùng góp ý về giao diện và sửa trước (so với ảnh Stitch trong `design/stitch/*.jpg`).
   2. Nếu đã có token: làm giai đoạn 5 (sync thật), bắt đầu với connector có token, thử bằng dữ liệu thật.
   3. Nếu chưa có token: làm giai đoạn 6 (xuất Excel/PDF) hoặc cắt gọn font Material Symbols (mục 9).
+- Khi người dùng yêu cầu **đóng gói theme / phát hành bản mới**: làm ngay theo mục 12, không hỏi lại.
 - Cách kiểm tra giao diện không cần Chrome: xem mục 2 (Playwright + Edge + cookie sinh bằng PHP). Với wp-admin cần thêm cookie `AUTH_COOKIE` (path lấy từ `ADMIN_COOKIE_PATH`, không viết cứng `/wp-admin`; xem mục 11).
 
 ## 1. Tổng quan
@@ -183,6 +184,7 @@ Site dùng plugin bảo mật **Hide My WP**: plugin này đổi hoặc ẩn đ�
 - JS lấy mọi URL từ `#mkt-config` do PHP in ra (`inc/assets.php`); không ghép URL tuyệt đối, không đoán URL mặc định. Vite giữ `base: './'`; CSS `url()` chỉ dùng đường dẫn tương đối.
 - Không nhận diện trang bằng `$_SERVER['REQUEST_URI']` hoặc so chuỗi URL. Dùng `$pagenow`, `did_action('login_init')` (xem `mkt_is_login_page()`), `is_admin()`, `wp_doing_ajax()`, `wp_is_json_request()`, query var `mkt_screen`.
 - Redirect qua `wp_safe_redirect()` với URL sinh từ hàm WP.
+- **Ghost Mode**: Hide My WP lọc `wp_redirect` (`models/Rewrite.php::sanitize_redirect`) và trả 404 khi khách bị đưa tới trang đăng nhập đã đổi tên. Vì vậy mọi redirect của **khách** tới login phải dùng `mkt_guest_redirect()` (`inc/access.php`, gửi `header Location` trực tiếp), không dùng `auth_redirect()`/`wp_safe_redirect()`. Tổng quan nay là `/dashboard/overview/` (không phải `/dashboard/`, vốn khớp đường tắt `/dashboard` của WP nên HMW trả 404 cho khách). Đã kiểm tra 2026-12-04: `/`, `/dashboard/overview/`, `/dashboard/ads/` → 302 tới `/ghost-login`.
 - Không đưa khách chưa đăng nhập tới `/dashboard/` (Hide My WP trả 404). Điểm vào cho khách dùng `mkt_entry_url()`; logo ở trang đăng nhập trỏ về `home_url('/')`; đăng xuất dùng `wp_logout_url()` không kèm tham số.
 - Lớp `wp-theme-*` trên `<body>` đã bị gỡ (`inc/setup.php`) để không lộ tên theme.
 
@@ -211,3 +213,12 @@ Site dùng plugin bảo mật **Hide My WP**: plugin này đổi hoặc ẩn đ�
 **Cấu hình Hide My WP nên dùng**
 - Không chặn route `/dashboard/*` (theme tự bắt đăng nhập) và namespace REST `mkd/v1`.
 - Ghi các đường dẫn mới (login, admin, REST prefix) vào mục 2 mỗi khi đổi. KHÔNG ghi mật khẩu/secret.
+
+## 12. Đóng gói theme để đưa lên site live (làm ngay khi được yêu cầu, không hỏi lại)
+Kết quả: `D:\laragon\www\marketing\wp-content\themes\marketingtheme-<version>.zip` (~4,5 MB), với `<version>` đọc từ dòng `Version:` trong `style.css` (vd. `marketingtheme-0.1.0.zip`). Thư mục gốc BÊN TRONG zip vẫn là `marketingtheme/` (không kèm version). KHÔNG ghi đè và KHÔNG xoá các bản zip cũ: mỗi version một file riêng để người dùng quay lại được khi cần. Nếu `marketingtheme-<version>.zip` đã tồn tại mà code đã đổi, tăng `Version:` trong `style.css` (semver: sửa lỗi nhỏ → patch, tính năng → minor) rồi mới đóng gói; không tự ghi đè file trùng tên. Cài qua wp-admin › Giao diện › Tải lên.
+1. `npm run build` trong thư mục theme để `dist/` (có `dist/.vite/manifest.json`) mới nhất.
+2. Copy vào thư mục tạm (scratchpad) `pkg/marketingtheme/` chỉ các mục: `style.css`, `functions.php`, `index.php`, `404.php`, `inc/`, `templates/`, `template-parts/`, **`dist/`** (bắt buộc giữ: chứa toàn bộ CSS/JS/font; thiếu là mất giao diện).
+3. LOẠI: `node_modules/`, `CLAUDE.md`, `.git/`, `.gitignore`, `design/`, `src/`, `package.json`, `package-lock.json`, `vite.config.js`.
+4. Nén bằng .NET `System.IO.Compression.ZipFile` (PowerShell), thư mục gốc trong zip là `marketingtheme/`, entry dùng dấu `/` (không dùng Compress-Archive của PS 5.1 vì ghi `\`; máy không có lệnh `zip`). Cẩn thận đường dẫn scratchpad dạng rút gọn 8.3 (`ITDEV~1`): tính `$base` từ `$root.Parent.FullName`, không dùng `Resolve-Path`, kẻo tên entry bị cắt mất ký tự đầu.
+5. Kiểm tra: mọi entry bắt đầu bằng `marketingtheme/`, có `dist/.vite/manifest.json`, không có `node_modules`, `CLAUDE.md`, `design`, `src`, `package*.json`.
+6. Nhắc người dùng: plugin `mkt-dashboard` phải cài riêng trên site live; sau khi kích hoạt theme, lưu lại Cài đặt › Đường dẫn tĩnh; kiểm tra lại theo mục 11 nếu site live có Hide My WP.

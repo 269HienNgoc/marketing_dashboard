@@ -35,8 +35,7 @@ add_action(
 	'template_redirect',
 	static function (): void {
 		if ( ! mkt_current_screen() && ( is_front_page() || is_home() ) ) {
-			wp_safe_redirect( mkt_entry_url() );
-			exit;
+			mkt_guest_redirect( mkt_entry_url() );
 		}
 	},
 	5

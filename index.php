@@ -5,5 +5,4 @@
  * @package marketingtheme
  */
 
-wp_safe_redirect( mkt_entry_url() );
-exit;
+mkt_guest_redirect( mkt_entry_url() );

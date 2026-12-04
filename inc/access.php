@@ -16,6 +16,23 @@ function mkt_user_is_manager(): bool {
 	return current_user_can( 'mkd_manage' ) || current_user_can( 'manage_options' );
 }
 
+/**
+ * Chuyển hướng khách chưa đăng nhập tới URL do wp_login_url() sinh ra.
+ *
+ * Không dùng wp_redirect()/auth_redirect(): khi bật Ghost Mode, Hide My WP lọc wp_redirect
+ * và trả 404 nếu khách bị đưa tới trang đăng nhập đã đổi tên (models/Rewrite.php, sanitize_redirect).
+ * Chỉ truyền URL tin cậy (login URL), không truyền URL do người dùng cung cấp.
+ */
+function mkt_guest_redirect( string $url ): void {
+	if ( is_user_logged_in() ) {
+		wp_safe_redirect( $url );
+		exit;
+	}
+	nocache_headers();
+	header( 'Location: ' . esc_url_raw( $url ), true, 302 );
+	exit;
+}
+
 // Bắt đăng nhập + kiểm tra quyền khi vào /dashboard/*.
 add_action(
 	'template_redirect',
@@ -25,7 +42,7 @@ add_action(
 		}
 		nocache_headers();
 		if ( ! is_user_logged_in() ) {
-			auth_redirect();
+			mkt_guest_redirect( wp_login_url( home_url( add_query_arg( array() ) ) ) );
 		}
 		if ( ! mkt_user_can_view() ) {
 			wp_die(

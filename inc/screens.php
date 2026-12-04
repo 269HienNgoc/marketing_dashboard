@@ -25,12 +25,13 @@ function mkt_screens(): array {
 }
 
 function mkt_dashboard_url( string $screen = 'overview' ): string {
-	return 'overview' === $screen ? home_url( '/dashboard/' ) : home_url( '/dashboard/' . $screen . '/' );
+	// Tổng quan là /dashboard/overview/ (không phải /dashboard/): /dashboard/ trùng đường tắt của WP nên Hide My WP trả 404 cho khách.
+	return home_url( '/dashboard/' . $screen . '/' );
 }
 
 /**
  * Điểm vào site: đã đăng nhập → dashboard; khách → trang đăng nhập (kèm redirect_to dashboard).
- * Không đưa khách tới /dashboard/: đó là đường tắt vào wp-admin của WP, Hide My WP trả 404 cho khách (CLAUDE.md mục 11).
+ * Không đưa khách tới /dashboard (không có gì phía sau): đó là đường tắt vào wp-admin của WP (CLAUDE.md mục 11).
  */
 function mkt_entry_url(): string {
 	return is_user_logged_in() ? mkt_dashboard_url() : wp_login_url( mkt_dashboard_url() );
